@@ -1,0 +1,6002 @@
+[
+  {
+    "node": "ESP32-N1",
+    "temp_c": 88.0,
+    "vbus_v": 5.93,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N2",
+    "temp_c": 40.2,
+    "vbus_v": 5.05,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N3",
+    "temp_c": 96.8,
+    "vbus_v": 4.05,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N4",
+    "temp_c": 71.2,
+    "vbus_v": 5.85,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N5",
+    "temp_c": 66.9,
+    "vbus_v": 4.61,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N6",
+    "temp_c": 41.0,
+    "vbus_v": 4.68,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N7",
+    "temp_c": 82.1,
+    "vbus_v": 5.64,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N8",
+    "temp_c": 58.9,
+    "vbus_v": 4.26,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N9",
+    "temp_c": 44.7,
+    "vbus_v": 4.51,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N10",
+    "temp_c": 79.6,
+    "vbus_v": 5.4,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N11",
+    "temp_c": 48.9,
+    "vbus_v": 4.39,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N12",
+    "temp_c": 54.1,
+    "vbus_v": 5.97,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N13",
+    "temp_c": 49.2,
+    "vbus_v": 4.68,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N14",
+    "temp_c": 58.4,
+    "vbus_v": 5.06,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N15",
+    "temp_c": 36.6,
+    "vbus_v": 4.16,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N16",
+    "temp_c": 43.7,
+    "vbus_v": 6.0,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N17",
+    "temp_c": 45.9,
+    "vbus_v": 4.89,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N18",
+    "temp_c": 73.7,
+    "vbus_v": 5.31,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N19",
+    "temp_c": 82.0,
+    "vbus_v": 5.57,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N20",
+    "temp_c": 81.4,
+    "vbus_v": 4.76,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N21",
+    "temp_c": 66.2,
+    "vbus_v": 4.66,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N22",
+    "temp_c": 84.7,
+    "vbus_v": 5.14,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N23",
+    "temp_c": 70.2,
+    "vbus_v": 4.18,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N24",
+    "temp_c": 85.4,
+    "vbus_v": 4.32,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N25",
+    "temp_c": 82.6,
+    "vbus_v": 4.55,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N26",
+    "temp_c": 81.3,
+    "vbus_v": 5.17,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N27",
+    "temp_c": 73.2,
+    "vbus_v": 4.71,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N28",
+    "temp_c": 70.3,
+    "vbus_v": 4.42,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N29",
+    "temp_c": 50.2,
+    "vbus_v": 4.42,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N30",
+    "temp_c": 37.5,
+    "vbus_v": 5.42,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N31",
+    "temp_c": 41.0,
+    "vbus_v": 5.83,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N32",
+    "temp_c": 55.4,
+    "vbus_v": 5.23,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N33",
+    "temp_c": 89.6,
+    "vbus_v": 4.9,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N34",
+    "temp_c": 42.8,
+    "vbus_v": 4.16,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N35",
+    "temp_c": 43.0,
+    "vbus_v": 5.03,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N36",
+    "temp_c": 89.9,
+    "vbus_v": 5.51,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N37",
+    "temp_c": 81.2,
+    "vbus_v": 4.37,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N38",
+    "temp_c": 90.5,
+    "vbus_v": 4.69,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N39",
+    "temp_c": 71.4,
+    "vbus_v": 5.91,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N40",
+    "temp_c": 92.3,
+    "vbus_v": 5.9,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N41",
+    "temp_c": 38.9,
+    "vbus_v": 5.1,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N42",
+    "temp_c": 54.0,
+    "vbus_v": 5.25,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N43",
+    "temp_c": 82.2,
+    "vbus_v": 4.03,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N44",
+    "temp_c": 99.8,
+    "vbus_v": 5.52,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N45",
+    "temp_c": 58.1,
+    "vbus_v": 4.15,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N46",
+    "temp_c": 36.7,
+    "vbus_v": 4.37,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N47",
+    "temp_c": 84.1,
+    "vbus_v": 5.67,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N48",
+    "temp_c": 77.3,
+    "vbus_v": 4.48,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N49",
+    "temp_c": 94.8,
+    "vbus_v": 5.92,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N50",
+    "temp_c": 60.5,
+    "vbus_v": 4.14,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N51",
+    "temp_c": 87.4,
+    "vbus_v": 5.43,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N52",
+    "temp_c": 77.7,
+    "vbus_v": 5.48,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N53",
+    "temp_c": 69.0,
+    "vbus_v": 4.17,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N54",
+    "temp_c": 77.7,
+    "vbus_v": 5.17,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N55",
+    "temp_c": 52.1,
+    "vbus_v": 5.7,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N56",
+    "temp_c": 66.3,
+    "vbus_v": 5.87,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N57",
+    "temp_c": 39.2,
+    "vbus_v": 4.05,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N58",
+    "temp_c": 73.8,
+    "vbus_v": 4.97,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N59",
+    "temp_c": 65.6,
+    "vbus_v": 5.2,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N60",
+    "temp_c": 97.0,
+    "vbus_v": 5.46,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N61",
+    "temp_c": 45.7,
+    "vbus_v": 4.87,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N62",
+    "temp_c": 95.6,
+    "vbus_v": 4.27,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N63",
+    "temp_c": 59.3,
+    "vbus_v": 4.57,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N64",
+    "temp_c": 35.7,
+    "vbus_v": 4.38,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N65",
+    "temp_c": 37.0,
+    "vbus_v": 4.92,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N66",
+    "temp_c": 58.1,
+    "vbus_v": 4.54,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N67",
+    "temp_c": 66.0,
+    "vbus_v": 5.64,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N68",
+    "temp_c": 47.0,
+    "vbus_v": 4.82,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N69",
+    "temp_c": 55.6,
+    "vbus_v": 4.79,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N70",
+    "temp_c": 49.8,
+    "vbus_v": 5.43,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N71",
+    "temp_c": 79.0,
+    "vbus_v": 4.04,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N72",
+    "temp_c": 48.2,
+    "vbus_v": 4.63,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N73",
+    "temp_c": 64.1,
+    "vbus_v": 4.89,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N74",
+    "temp_c": 81.9,
+    "vbus_v": 5.88,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N75",
+    "temp_c": 45.9,
+    "vbus_v": 4.96,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N76",
+    "temp_c": 35.2,
+    "vbus_v": 4.16,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N77",
+    "temp_c": 99.3,
+    "vbus_v": 4.34,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N78",
+    "temp_c": 59.4,
+    "vbus_v": 5.98,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N79",
+    "temp_c": 46.7,
+    "vbus_v": 5.13,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N80",
+    "temp_c": 53.6,
+    "vbus_v": 5.16,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N81",
+    "temp_c": 70.8,
+    "vbus_v": 5.33,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N82",
+    "temp_c": 38.3,
+    "vbus_v": 4.69,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N83",
+    "temp_c": 70.7,
+    "vbus_v": 4.99,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N84",
+    "temp_c": 59.6,
+    "vbus_v": 4.82,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N85",
+    "temp_c": 62.8,
+    "vbus_v": 5.45,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N86",
+    "temp_c": 35.4,
+    "vbus_v": 4.38,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N87",
+    "temp_c": 80.3,
+    "vbus_v": 5.38,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N88",
+    "temp_c": 39.7,
+    "vbus_v": 4.6,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N89",
+    "temp_c": 53.7,
+    "vbus_v": 5.84,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N90",
+    "temp_c": 80.2,
+    "vbus_v": 5.74,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N91",
+    "temp_c": 62.8,
+    "vbus_v": 4.11,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N92",
+    "temp_c": 83.7,
+    "vbus_v": 4.9,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N93",
+    "temp_c": 39.4,
+    "vbus_v": 4.86,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N94",
+    "temp_c": 72.9,
+    "vbus_v": 5.99,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N95",
+    "temp_c": 83.4,
+    "vbus_v": 5.31,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N96",
+    "temp_c": 51.8,
+    "vbus_v": 5.93,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N97",
+    "temp_c": 96.1,
+    "vbus_v": 4.13,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N98",
+    "temp_c": 36.9,
+    "vbus_v": 5.21,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N99",
+    "temp_c": 82.7,
+    "vbus_v": 5.95,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N100",
+    "temp_c": 80.7,
+    "vbus_v": 5.98,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N101",
+    "temp_c": 57.6,
+    "vbus_v": 4.63,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N102",
+    "temp_c": 52.3,
+    "vbus_v": 4.66,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N103",
+    "temp_c": 67.9,
+    "vbus_v": 5.89,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N104",
+    "temp_c": 35.0,
+    "vbus_v": 4.97,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N105",
+    "temp_c": 67.3,
+    "vbus_v": 4.82,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N106",
+    "temp_c": 74.3,
+    "vbus_v": 4.35,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N107",
+    "temp_c": 71.7,
+    "vbus_v": 5.04,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N108",
+    "temp_c": 78.9,
+    "vbus_v": 5.03,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N109",
+    "temp_c": 44.0,
+    "vbus_v": 5.21,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N110",
+    "temp_c": 98.3,
+    "vbus_v": 5.79,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N111",
+    "temp_c": 74.9,
+    "vbus_v": 4.17,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N112",
+    "temp_c": 49.6,
+    "vbus_v": 5.32,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N113",
+    "temp_c": 83.1,
+    "vbus_v": 5.83,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N114",
+    "temp_c": 94.4,
+    "vbus_v": 5.27,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N115",
+    "temp_c": 86.0,
+    "vbus_v": 4.61,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N116",
+    "temp_c": 35.1,
+    "vbus_v": 4.15,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N117",
+    "temp_c": 51.7,
+    "vbus_v": 5.78,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N118",
+    "temp_c": 61.5,
+    "vbus_v": 4.59,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N119",
+    "temp_c": 91.4,
+    "vbus_v": 4.03,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N120",
+    "temp_c": 83.8,
+    "vbus_v": 4.94,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N121",
+    "temp_c": 72.0,
+    "vbus_v": 5.17,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N122",
+    "temp_c": 85.5,
+    "vbus_v": 5.41,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N123",
+    "temp_c": 90.6,
+    "vbus_v": 4.12,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N124",
+    "temp_c": 67.0,
+    "vbus_v": 4.96,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N125",
+    "temp_c": 47.0,
+    "vbus_v": 4.21,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N126",
+    "temp_c": 67.0,
+    "vbus_v": 4.81,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N127",
+    "temp_c": 84.8,
+    "vbus_v": 5.55,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N128",
+    "temp_c": 73.9,
+    "vbus_v": 5.31,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N129",
+    "temp_c": 58.4,
+    "vbus_v": 4.76,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N130",
+    "temp_c": 39.8,
+    "vbus_v": 5.69,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N131",
+    "temp_c": 82.0,
+    "vbus_v": 4.72,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N132",
+    "temp_c": 88.2,
+    "vbus_v": 4.38,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N133",
+    "temp_c": 93.4,
+    "vbus_v": 5.65,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N134",
+    "temp_c": 51.1,
+    "vbus_v": 5.9,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N135",
+    "temp_c": 94.7,
+    "vbus_v": 4.49,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N136",
+    "temp_c": 69.1,
+    "vbus_v": 5.12,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N137",
+    "temp_c": 70.0,
+    "vbus_v": 5.66,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N138",
+    "temp_c": 66.0,
+    "vbus_v": 5.8,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N139",
+    "temp_c": 46.4,
+    "vbus_v": 4.24,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N140",
+    "temp_c": 73.6,
+    "vbus_v": 4.1,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N141",
+    "temp_c": 71.7,
+    "vbus_v": 4.9,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N142",
+    "temp_c": 46.6,
+    "vbus_v": 5.16,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N143",
+    "temp_c": 98.5,
+    "vbus_v": 5.61,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N144",
+    "temp_c": 55.3,
+    "vbus_v": 4.84,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N145",
+    "temp_c": 74.7,
+    "vbus_v": 4.87,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N146",
+    "temp_c": 71.4,
+    "vbus_v": 4.78,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N147",
+    "temp_c": 74.2,
+    "vbus_v": 4.53,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N148",
+    "temp_c": 67.3,
+    "vbus_v": 5.63,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N149",
+    "temp_c": 96.1,
+    "vbus_v": 4.29,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N150",
+    "temp_c": 53.8,
+    "vbus_v": 5.6,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N151",
+    "temp_c": 39.7,
+    "vbus_v": 4.6,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N152",
+    "temp_c": 47.6,
+    "vbus_v": 4.97,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N153",
+    "temp_c": 64.5,
+    "vbus_v": 5.31,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N154",
+    "temp_c": 55.7,
+    "vbus_v": 5.21,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N155",
+    "temp_c": 74.5,
+    "vbus_v": 5.82,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N156",
+    "temp_c": 68.3,
+    "vbus_v": 4.87,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N157",
+    "temp_c": 64.9,
+    "vbus_v": 5.25,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N158",
+    "temp_c": 86.3,
+    "vbus_v": 4.13,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N159",
+    "temp_c": 91.5,
+    "vbus_v": 4.43,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N160",
+    "temp_c": 67.5,
+    "vbus_v": 5.51,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N161",
+    "temp_c": 97.5,
+    "vbus_v": 4.36,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N162",
+    "temp_c": 35.3,
+    "vbus_v": 4.58,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N163",
+    "temp_c": 73.1,
+    "vbus_v": 5.15,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N164",
+    "temp_c": 87.2,
+    "vbus_v": 5.47,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N165",
+    "temp_c": 98.0,
+    "vbus_v": 5.14,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N166",
+    "temp_c": 65.9,
+    "vbus_v": 4.41,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N167",
+    "temp_c": 72.7,
+    "vbus_v": 4.93,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N168",
+    "temp_c": 36.2,
+    "vbus_v": 4.98,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N169",
+    "temp_c": 75.0,
+    "vbus_v": 4.01,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N170",
+    "temp_c": 52.3,
+    "vbus_v": 4.3,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N171",
+    "temp_c": 83.4,
+    "vbus_v": 4.13,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N172",
+    "temp_c": 35.7,
+    "vbus_v": 4.53,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N173",
+    "temp_c": 96.9,
+    "vbus_v": 5.85,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N174",
+    "temp_c": 66.8,
+    "vbus_v": 4.44,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N175",
+    "temp_c": 65.4,
+    "vbus_v": 5.77,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N176",
+    "temp_c": 66.1,
+    "vbus_v": 4.5,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N177",
+    "temp_c": 92.4,
+    "vbus_v": 4.5,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N178",
+    "temp_c": 54.5,
+    "vbus_v": 5.99,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N179",
+    "temp_c": 66.9,
+    "vbus_v": 4.73,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N180",
+    "temp_c": 67.5,
+    "vbus_v": 4.67,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N181",
+    "temp_c": 52.8,
+    "vbus_v": 4.24,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N182",
+    "temp_c": 42.2,
+    "vbus_v": 5.71,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N183",
+    "temp_c": 46.2,
+    "vbus_v": 5.58,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N184",
+    "temp_c": 68.0,
+    "vbus_v": 4.4,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N185",
+    "temp_c": 69.8,
+    "vbus_v": 5.02,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N186",
+    "temp_c": 58.6,
+    "vbus_v": 5.74,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N187",
+    "temp_c": 92.0,
+    "vbus_v": 5.12,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N188",
+    "temp_c": 92.8,
+    "vbus_v": 5.21,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N189",
+    "temp_c": 66.6,
+    "vbus_v": 5.58,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N190",
+    "temp_c": 70.3,
+    "vbus_v": 4.16,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N191",
+    "temp_c": 56.8,
+    "vbus_v": 5.37,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N192",
+    "temp_c": 53.8,
+    "vbus_v": 5.28,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N193",
+    "temp_c": 92.2,
+    "vbus_v": 5.46,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N194",
+    "temp_c": 52.4,
+    "vbus_v": 5.61,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N195",
+    "temp_c": 73.7,
+    "vbus_v": 4.12,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N196",
+    "temp_c": 48.3,
+    "vbus_v": 4.12,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N197",
+    "temp_c": 96.8,
+    "vbus_v": 5.54,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N198",
+    "temp_c": 66.9,
+    "vbus_v": 4.97,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N199",
+    "temp_c": 58.2,
+    "vbus_v": 4.02,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N200",
+    "temp_c": 90.7,
+    "vbus_v": 4.19,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N201",
+    "temp_c": 76.9,
+    "vbus_v": 5.78,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N202",
+    "temp_c": 86.7,
+    "vbus_v": 5.11,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N203",
+    "temp_c": 48.8,
+    "vbus_v": 4.89,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N204",
+    "temp_c": 61.3,
+    "vbus_v": 4.75,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N205",
+    "temp_c": 41.9,
+    "vbus_v": 4.66,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N206",
+    "temp_c": 87.6,
+    "vbus_v": 5.76,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N207",
+    "temp_c": 76.5,
+    "vbus_v": 4.88,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N208",
+    "temp_c": 51.3,
+    "vbus_v": 4.75,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N209",
+    "temp_c": 62.3,
+    "vbus_v": 5.05,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N210",
+    "temp_c": 84.9,
+    "vbus_v": 4.42,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N211",
+    "temp_c": 80.0,
+    "vbus_v": 4.55,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N212",
+    "temp_c": 77.9,
+    "vbus_v": 5.92,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N213",
+    "temp_c": 96.9,
+    "vbus_v": 5.44,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N214",
+    "temp_c": 56.8,
+    "vbus_v": 4.06,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N215",
+    "temp_c": 87.5,
+    "vbus_v": 5.68,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N216",
+    "temp_c": 62.7,
+    "vbus_v": 4.06,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N217",
+    "temp_c": 60.0,
+    "vbus_v": 5.32,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N218",
+    "temp_c": 54.5,
+    "vbus_v": 5.94,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N219",
+    "temp_c": 78.4,
+    "vbus_v": 5.51,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N220",
+    "temp_c": 82.3,
+    "vbus_v": 5.72,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N221",
+    "temp_c": 60.4,
+    "vbus_v": 4.12,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N222",
+    "temp_c": 84.4,
+    "vbus_v": 4.01,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N223",
+    "temp_c": 77.8,
+    "vbus_v": 4.28,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N224",
+    "temp_c": 43.6,
+    "vbus_v": 5.29,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N225",
+    "temp_c": 96.4,
+    "vbus_v": 5.88,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N226",
+    "temp_c": 95.5,
+    "vbus_v": 4.78,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N227",
+    "temp_c": 83.7,
+    "vbus_v": 5.96,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N228",
+    "temp_c": 85.6,
+    "vbus_v": 4.36,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N229",
+    "temp_c": 85.8,
+    "vbus_v": 4.94,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N230",
+    "temp_c": 75.9,
+    "vbus_v": 5.05,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N231",
+    "temp_c": 45.9,
+    "vbus_v": 5.22,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N232",
+    "temp_c": 38.1,
+    "vbus_v": 4.38,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N233",
+    "temp_c": 65.4,
+    "vbus_v": 4.22,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N234",
+    "temp_c": 64.8,
+    "vbus_v": 4.74,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N235",
+    "temp_c": 69.2,
+    "vbus_v": 4.32,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N236",
+    "temp_c": 89.0,
+    "vbus_v": 4.67,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N237",
+    "temp_c": 97.6,
+    "vbus_v": 5.46,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N238",
+    "temp_c": 81.1,
+    "vbus_v": 4.27,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N239",
+    "temp_c": 37.8,
+    "vbus_v": 5.43,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N240",
+    "temp_c": 97.3,
+    "vbus_v": 5.49,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N241",
+    "temp_c": 72.1,
+    "vbus_v": 4.43,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N242",
+    "temp_c": 43.4,
+    "vbus_v": 5.72,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N243",
+    "temp_c": 66.0,
+    "vbus_v": 4.47,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N244",
+    "temp_c": 46.7,
+    "vbus_v": 4.13,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N245",
+    "temp_c": 67.2,
+    "vbus_v": 5.45,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N246",
+    "temp_c": 82.4,
+    "vbus_v": 4.09,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N247",
+    "temp_c": 58.5,
+    "vbus_v": 4.51,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N248",
+    "temp_c": 88.1,
+    "vbus_v": 5.04,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N249",
+    "temp_c": 61.2,
+    "vbus_v": 5.58,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N250",
+    "temp_c": 98.1,
+    "vbus_v": 5.49,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N251",
+    "temp_c": 72.6,
+    "vbus_v": 5.0,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N252",
+    "temp_c": 47.9,
+    "vbus_v": 5.58,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N253",
+    "temp_c": 93.2,
+    "vbus_v": 5.78,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N254",
+    "temp_c": 83.7,
+    "vbus_v": 5.06,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N255",
+    "temp_c": 42.4,
+    "vbus_v": 4.33,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N256",
+    "temp_c": 43.1,
+    "vbus_v": 5.5,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N257",
+    "temp_c": 59.4,
+    "vbus_v": 4.96,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N258",
+    "temp_c": 54.8,
+    "vbus_v": 5.32,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N259",
+    "temp_c": 49.2,
+    "vbus_v": 4.97,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N260",
+    "temp_c": 39.1,
+    "vbus_v": 5.75,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N261",
+    "temp_c": 84.7,
+    "vbus_v": 4.05,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N262",
+    "temp_c": 67.9,
+    "vbus_v": 4.72,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N263",
+    "temp_c": 92.5,
+    "vbus_v": 4.85,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N264",
+    "temp_c": 45.3,
+    "vbus_v": 5.29,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N265",
+    "temp_c": 36.8,
+    "vbus_v": 4.86,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N266",
+    "temp_c": 72.2,
+    "vbus_v": 5.26,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N267",
+    "temp_c": 79.7,
+    "vbus_v": 4.77,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N268",
+    "temp_c": 94.9,
+    "vbus_v": 5.87,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N269",
+    "temp_c": 94.4,
+    "vbus_v": 5.97,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N270",
+    "temp_c": 41.0,
+    "vbus_v": 5.65,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N271",
+    "temp_c": 87.9,
+    "vbus_v": 4.52,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N272",
+    "temp_c": 63.5,
+    "vbus_v": 5.58,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N273",
+    "temp_c": 60.7,
+    "vbus_v": 5.46,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N274",
+    "temp_c": 64.4,
+    "vbus_v": 4.2,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N275",
+    "temp_c": 40.5,
+    "vbus_v": 4.77,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N276",
+    "temp_c": 83.4,
+    "vbus_v": 5.22,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N277",
+    "temp_c": 90.2,
+    "vbus_v": 5.41,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N278",
+    "temp_c": 45.8,
+    "vbus_v": 5.0,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N279",
+    "temp_c": 55.3,
+    "vbus_v": 4.46,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N280",
+    "temp_c": 84.1,
+    "vbus_v": 5.44,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N281",
+    "temp_c": 70.9,
+    "vbus_v": 4.75,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N282",
+    "temp_c": 80.3,
+    "vbus_v": 4.1,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N283",
+    "temp_c": 55.4,
+    "vbus_v": 5.3,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N284",
+    "temp_c": 92.3,
+    "vbus_v": 5.72,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N285",
+    "temp_c": 75.3,
+    "vbus_v": 4.66,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N286",
+    "temp_c": 60.5,
+    "vbus_v": 5.41,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N287",
+    "temp_c": 38.9,
+    "vbus_v": 5.7,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N288",
+    "temp_c": 60.0,
+    "vbus_v": 5.51,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N289",
+    "temp_c": 79.9,
+    "vbus_v": 4.55,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N290",
+    "temp_c": 73.0,
+    "vbus_v": 5.38,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N291",
+    "temp_c": 48.9,
+    "vbus_v": 4.53,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N292",
+    "temp_c": 49.0,
+    "vbus_v": 5.58,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N293",
+    "temp_c": 46.1,
+    "vbus_v": 4.58,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N294",
+    "temp_c": 88.8,
+    "vbus_v": 5.56,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N295",
+    "temp_c": 73.0,
+    "vbus_v": 4.48,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N296",
+    "temp_c": 86.2,
+    "vbus_v": 4.41,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N297",
+    "temp_c": 76.6,
+    "vbus_v": 5.88,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N298",
+    "temp_c": 35.3,
+    "vbus_v": 5.54,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N299",
+    "temp_c": 79.1,
+    "vbus_v": 4.39,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N300",
+    "temp_c": 78.0,
+    "vbus_v": 4.09,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N301",
+    "temp_c": 98.0,
+    "vbus_v": 4.3,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N302",
+    "temp_c": 83.3,
+    "vbus_v": 5.24,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N303",
+    "temp_c": 42.6,
+    "vbus_v": 4.1,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N304",
+    "temp_c": 56.5,
+    "vbus_v": 5.6,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N305",
+    "temp_c": 39.6,
+    "vbus_v": 4.94,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N306",
+    "temp_c": 82.8,
+    "vbus_v": 5.73,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N307",
+    "temp_c": 62.8,
+    "vbus_v": 4.54,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N308",
+    "temp_c": 58.4,
+    "vbus_v": 4.53,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N309",
+    "temp_c": 76.6,
+    "vbus_v": 5.79,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N310",
+    "temp_c": 39.7,
+    "vbus_v": 4.33,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N311",
+    "temp_c": 97.9,
+    "vbus_v": 4.3,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N312",
+    "temp_c": 79.8,
+    "vbus_v": 4.0,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N313",
+    "temp_c": 46.9,
+    "vbus_v": 4.76,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N314",
+    "temp_c": 92.8,
+    "vbus_v": 4.46,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N315",
+    "temp_c": 78.5,
+    "vbus_v": 5.07,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N316",
+    "temp_c": 97.1,
+    "vbus_v": 4.82,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N317",
+    "temp_c": 72.1,
+    "vbus_v": 5.52,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N318",
+    "temp_c": 47.3,
+    "vbus_v": 5.05,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N319",
+    "temp_c": 92.9,
+    "vbus_v": 4.44,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N320",
+    "temp_c": 50.5,
+    "vbus_v": 4.6,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N321",
+    "temp_c": 49.3,
+    "vbus_v": 4.16,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N322",
+    "temp_c": 36.3,
+    "vbus_v": 5.39,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N323",
+    "temp_c": 90.3,
+    "vbus_v": 5.2,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N324",
+    "temp_c": 68.2,
+    "vbus_v": 4.31,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N325",
+    "temp_c": 72.3,
+    "vbus_v": 5.22,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N326",
+    "temp_c": 83.4,
+    "vbus_v": 5.89,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N327",
+    "temp_c": 62.0,
+    "vbus_v": 4.28,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N328",
+    "temp_c": 83.0,
+    "vbus_v": 5.84,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N329",
+    "temp_c": 63.9,
+    "vbus_v": 5.37,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N330",
+    "temp_c": 71.8,
+    "vbus_v": 5.43,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N331",
+    "temp_c": 74.4,
+    "vbus_v": 4.94,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N332",
+    "temp_c": 74.9,
+    "vbus_v": 5.8,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N333",
+    "temp_c": 64.9,
+    "vbus_v": 5.17,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N334",
+    "temp_c": 68.4,
+    "vbus_v": 4.17,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N335",
+    "temp_c": 65.3,
+    "vbus_v": 4.96,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N336",
+    "temp_c": 42.3,
+    "vbus_v": 5.16,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N337",
+    "temp_c": 49.1,
+    "vbus_v": 4.93,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N338",
+    "temp_c": 41.6,
+    "vbus_v": 5.69,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N339",
+    "temp_c": 97.3,
+    "vbus_v": 5.49,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N340",
+    "temp_c": 90.7,
+    "vbus_v": 5.34,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N341",
+    "temp_c": 39.7,
+    "vbus_v": 4.01,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N342",
+    "temp_c": 43.9,
+    "vbus_v": 4.29,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N343",
+    "temp_c": 37.2,
+    "vbus_v": 4.37,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N344",
+    "temp_c": 79.7,
+    "vbus_v": 4.69,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N345",
+    "temp_c": 46.3,
+    "vbus_v": 5.34,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N346",
+    "temp_c": 50.5,
+    "vbus_v": 5.83,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N347",
+    "temp_c": 48.4,
+    "vbus_v": 5.74,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N348",
+    "temp_c": 52.1,
+    "vbus_v": 4.69,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N349",
+    "temp_c": 87.5,
+    "vbus_v": 5.91,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N350",
+    "temp_c": 56.3,
+    "vbus_v": 5.38,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N351",
+    "temp_c": 40.7,
+    "vbus_v": 5.98,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N352",
+    "temp_c": 88.4,
+    "vbus_v": 5.98,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N353",
+    "temp_c": 74.6,
+    "vbus_v": 5.98,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N354",
+    "temp_c": 36.4,
+    "vbus_v": 5.32,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N355",
+    "temp_c": 50.4,
+    "vbus_v": 5.11,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N356",
+    "temp_c": 38.9,
+    "vbus_v": 5.8,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N357",
+    "temp_c": 48.5,
+    "vbus_v": 5.45,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N358",
+    "temp_c": 71.9,
+    "vbus_v": 4.08,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N359",
+    "temp_c": 85.5,
+    "vbus_v": 5.23,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N360",
+    "temp_c": 95.9,
+    "vbus_v": 4.88,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N361",
+    "temp_c": 91.1,
+    "vbus_v": 4.23,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N362",
+    "temp_c": 46.2,
+    "vbus_v": 4.53,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N363",
+    "temp_c": 80.2,
+    "vbus_v": 5.35,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N364",
+    "temp_c": 41.3,
+    "vbus_v": 4.84,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N365",
+    "temp_c": 45.1,
+    "vbus_v": 4.16,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N366",
+    "temp_c": 39.5,
+    "vbus_v": 5.0,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N367",
+    "temp_c": 88.9,
+    "vbus_v": 5.65,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N368",
+    "temp_c": 79.8,
+    "vbus_v": 5.08,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N369",
+    "temp_c": 93.8,
+    "vbus_v": 5.52,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N370",
+    "temp_c": 78.0,
+    "vbus_v": 4.23,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N371",
+    "temp_c": 77.9,
+    "vbus_v": 4.85,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N372",
+    "temp_c": 71.1,
+    "vbus_v": 4.63,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N373",
+    "temp_c": 69.2,
+    "vbus_v": 4.12,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N374",
+    "temp_c": 86.5,
+    "vbus_v": 5.72,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N375",
+    "temp_c": 59.5,
+    "vbus_v": 5.88,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N376",
+    "temp_c": 98.6,
+    "vbus_v": 4.38,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N377",
+    "temp_c": 52.2,
+    "vbus_v": 4.96,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N378",
+    "temp_c": 78.5,
+    "vbus_v": 4.68,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N379",
+    "temp_c": 91.7,
+    "vbus_v": 5.65,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N380",
+    "temp_c": 38.0,
+    "vbus_v": 5.93,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N381",
+    "temp_c": 39.4,
+    "vbus_v": 4.91,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N382",
+    "temp_c": 60.5,
+    "vbus_v": 4.33,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N383",
+    "temp_c": 57.6,
+    "vbus_v": 4.81,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N384",
+    "temp_c": 93.6,
+    "vbus_v": 4.23,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N385",
+    "temp_c": 51.3,
+    "vbus_v": 5.0,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N386",
+    "temp_c": 59.1,
+    "vbus_v": 4.59,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N387",
+    "temp_c": 44.0,
+    "vbus_v": 5.23,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N388",
+    "temp_c": 35.3,
+    "vbus_v": 4.11,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N389",
+    "temp_c": 44.4,
+    "vbus_v": 5.99,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N390",
+    "temp_c": 52.5,
+    "vbus_v": 4.6,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N391",
+    "temp_c": 98.2,
+    "vbus_v": 4.25,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N392",
+    "temp_c": 97.5,
+    "vbus_v": 4.8,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N393",
+    "temp_c": 55.7,
+    "vbus_v": 5.69,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N394",
+    "temp_c": 92.7,
+    "vbus_v": 5.43,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N395",
+    "temp_c": 54.7,
+    "vbus_v": 5.39,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N396",
+    "temp_c": 40.9,
+    "vbus_v": 5.14,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N397",
+    "temp_c": 80.1,
+    "vbus_v": 4.49,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N398",
+    "temp_c": 78.3,
+    "vbus_v": 4.13,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N399",
+    "temp_c": 78.9,
+    "vbus_v": 5.08,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N400",
+    "temp_c": 53.4,
+    "vbus_v": 5.42,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N401",
+    "temp_c": 61.5,
+    "vbus_v": 5.26,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N402",
+    "temp_c": 88.9,
+    "vbus_v": 5.91,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N403",
+    "temp_c": 55.6,
+    "vbus_v": 5.0,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N404",
+    "temp_c": 57.9,
+    "vbus_v": 5.13,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N405",
+    "temp_c": 68.9,
+    "vbus_v": 4.85,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N406",
+    "temp_c": 61.1,
+    "vbus_v": 4.32,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N407",
+    "temp_c": 92.4,
+    "vbus_v": 4.13,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N408",
+    "temp_c": 89.3,
+    "vbus_v": 5.99,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N409",
+    "temp_c": 93.8,
+    "vbus_v": 5.14,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N410",
+    "temp_c": 50.1,
+    "vbus_v": 5.02,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N411",
+    "temp_c": 41.3,
+    "vbus_v": 4.41,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N412",
+    "temp_c": 90.3,
+    "vbus_v": 4.9,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N413",
+    "temp_c": 81.8,
+    "vbus_v": 4.03,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N414",
+    "temp_c": 89.2,
+    "vbus_v": 4.34,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N415",
+    "temp_c": 61.8,
+    "vbus_v": 5.51,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N416",
+    "temp_c": 50.1,
+    "vbus_v": 5.6,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N417",
+    "temp_c": 81.5,
+    "vbus_v": 5.59,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N418",
+    "temp_c": 55.3,
+    "vbus_v": 4.07,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N419",
+    "temp_c": 71.9,
+    "vbus_v": 5.55,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N420",
+    "temp_c": 53.9,
+    "vbus_v": 5.76,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N421",
+    "temp_c": 74.7,
+    "vbus_v": 5.07,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N422",
+    "temp_c": 58.9,
+    "vbus_v": 4.7,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N423",
+    "temp_c": 35.5,
+    "vbus_v": 4.38,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N424",
+    "temp_c": 37.2,
+    "vbus_v": 4.18,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N425",
+    "temp_c": 86.7,
+    "vbus_v": 4.21,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N426",
+    "temp_c": 72.0,
+    "vbus_v": 4.86,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N427",
+    "temp_c": 80.3,
+    "vbus_v": 4.03,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N428",
+    "temp_c": 57.7,
+    "vbus_v": 4.25,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N429",
+    "temp_c": 55.3,
+    "vbus_v": 4.18,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N430",
+    "temp_c": 59.1,
+    "vbus_v": 4.78,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N431",
+    "temp_c": 53.4,
+    "vbus_v": 4.24,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N432",
+    "temp_c": 61.1,
+    "vbus_v": 4.07,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N433",
+    "temp_c": 46.1,
+    "vbus_v": 5.04,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N434",
+    "temp_c": 42.2,
+    "vbus_v": 5.95,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N435",
+    "temp_c": 66.7,
+    "vbus_v": 5.12,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N436",
+    "temp_c": 81.3,
+    "vbus_v": 5.25,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N437",
+    "temp_c": 49.1,
+    "vbus_v": 4.15,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N438",
+    "temp_c": 41.2,
+    "vbus_v": 5.17,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N439",
+    "temp_c": 87.1,
+    "vbus_v": 4.94,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N440",
+    "temp_c": 67.8,
+    "vbus_v": 4.1,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N441",
+    "temp_c": 74.9,
+    "vbus_v": 5.4,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N442",
+    "temp_c": 51.3,
+    "vbus_v": 5.91,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N443",
+    "temp_c": 84.4,
+    "vbus_v": 5.67,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N444",
+    "temp_c": 71.6,
+    "vbus_v": 5.61,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N445",
+    "temp_c": 99.9,
+    "vbus_v": 5.44,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N446",
+    "temp_c": 89.3,
+    "vbus_v": 4.97,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N447",
+    "temp_c": 50.1,
+    "vbus_v": 5.12,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N448",
+    "temp_c": 40.0,
+    "vbus_v": 5.73,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N449",
+    "temp_c": 91.8,
+    "vbus_v": 5.11,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N450",
+    "temp_c": 88.9,
+    "vbus_v": 5.84,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N451",
+    "temp_c": 46.8,
+    "vbus_v": 5.9,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N452",
+    "temp_c": 88.5,
+    "vbus_v": 5.44,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N453",
+    "temp_c": 69.7,
+    "vbus_v": 4.64,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N454",
+    "temp_c": 91.1,
+    "vbus_v": 4.01,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N455",
+    "temp_c": 88.8,
+    "vbus_v": 5.37,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N456",
+    "temp_c": 82.5,
+    "vbus_v": 4.85,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N457",
+    "temp_c": 90.2,
+    "vbus_v": 5.87,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N458",
+    "temp_c": 60.9,
+    "vbus_v": 4.3,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N459",
+    "temp_c": 39.3,
+    "vbus_v": 4.95,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N460",
+    "temp_c": 57.7,
+    "vbus_v": 4.1,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N461",
+    "temp_c": 92.9,
+    "vbus_v": 4.13,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N462",
+    "temp_c": 48.6,
+    "vbus_v": 5.44,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N463",
+    "temp_c": 36.3,
+    "vbus_v": 4.77,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N464",
+    "temp_c": 87.4,
+    "vbus_v": 5.0,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N465",
+    "temp_c": 97.4,
+    "vbus_v": 4.42,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N466",
+    "temp_c": 81.0,
+    "vbus_v": 4.75,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N467",
+    "temp_c": 41.6,
+    "vbus_v": 4.07,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N468",
+    "temp_c": 39.6,
+    "vbus_v": 4.7,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N469",
+    "temp_c": 92.7,
+    "vbus_v": 5.1,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N470",
+    "temp_c": 67.7,
+    "vbus_v": 4.33,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N471",
+    "temp_c": 55.2,
+    "vbus_v": 5.89,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N472",
+    "temp_c": 55.3,
+    "vbus_v": 5.47,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N473",
+    "temp_c": 89.8,
+    "vbus_v": 4.91,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N474",
+    "temp_c": 79.5,
+    "vbus_v": 4.39,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N475",
+    "temp_c": 85.2,
+    "vbus_v": 5.93,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N476",
+    "temp_c": 95.8,
+    "vbus_v": 5.85,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N477",
+    "temp_c": 66.8,
+    "vbus_v": 4.85,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N478",
+    "temp_c": 41.5,
+    "vbus_v": 5.63,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N479",
+    "temp_c": 74.4,
+    "vbus_v": 4.32,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N480",
+    "temp_c": 90.7,
+    "vbus_v": 4.53,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N481",
+    "temp_c": 77.0,
+    "vbus_v": 5.5,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N482",
+    "temp_c": 95.1,
+    "vbus_v": 5.45,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N483",
+    "temp_c": 45.4,
+    "vbus_v": 5.62,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N484",
+    "temp_c": 84.9,
+    "vbus_v": 4.12,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N485",
+    "temp_c": 54.1,
+    "vbus_v": 5.49,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N486",
+    "temp_c": 64.4,
+    "vbus_v": 4.67,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N487",
+    "temp_c": 74.2,
+    "vbus_v": 4.31,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N488",
+    "temp_c": 75.6,
+    "vbus_v": 5.11,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N489",
+    "temp_c": 99.5,
+    "vbus_v": 4.01,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N490",
+    "temp_c": 90.0,
+    "vbus_v": 5.5,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N491",
+    "temp_c": 43.0,
+    "vbus_v": 4.15,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N492",
+    "temp_c": 67.7,
+    "vbus_v": 5.16,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N493",
+    "temp_c": 74.2,
+    "vbus_v": 4.82,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N494",
+    "temp_c": 62.5,
+    "vbus_v": 5.71,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N495",
+    "temp_c": 59.5,
+    "vbus_v": 4.46,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N496",
+    "temp_c": 97.9,
+    "vbus_v": 5.24,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N497",
+    "temp_c": 57.9,
+    "vbus_v": 5.36,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N498",
+    "temp_c": 86.5,
+    "vbus_v": 5.41,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N499",
+    "temp_c": 66.4,
+    "vbus_v": 4.11,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N500",
+    "temp_c": 46.1,
+    "vbus_v": 4.5,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N501",
+    "temp_c": 41.1,
+    "vbus_v": 4.02,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N502",
+    "temp_c": 66.7,
+    "vbus_v": 4.38,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N503",
+    "temp_c": 45.2,
+    "vbus_v": 4.43,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N504",
+    "temp_c": 85.1,
+    "vbus_v": 4.5,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N505",
+    "temp_c": 83.6,
+    "vbus_v": 4.54,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N506",
+    "temp_c": 94.6,
+    "vbus_v": 4.53,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N507",
+    "temp_c": 82.8,
+    "vbus_v": 5.73,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N508",
+    "temp_c": 88.8,
+    "vbus_v": 5.72,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N509",
+    "temp_c": 95.7,
+    "vbus_v": 5.29,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N510",
+    "temp_c": 49.7,
+    "vbus_v": 5.43,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N511",
+    "temp_c": 60.5,
+    "vbus_v": 5.7,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N512",
+    "temp_c": 68.3,
+    "vbus_v": 5.26,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N513",
+    "temp_c": 91.9,
+    "vbus_v": 5.93,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N514",
+    "temp_c": 96.5,
+    "vbus_v": 5.6,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N515",
+    "temp_c": 40.1,
+    "vbus_v": 4.68,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N516",
+    "temp_c": 48.0,
+    "vbus_v": 4.88,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N517",
+    "temp_c": 83.3,
+    "vbus_v": 5.99,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N518",
+    "temp_c": 78.0,
+    "vbus_v": 4.75,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N519",
+    "temp_c": 93.4,
+    "vbus_v": 5.27,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N520",
+    "temp_c": 77.2,
+    "vbus_v": 4.41,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N521",
+    "temp_c": 96.5,
+    "vbus_v": 5.45,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N522",
+    "temp_c": 84.4,
+    "vbus_v": 5.02,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N523",
+    "temp_c": 51.0,
+    "vbus_v": 4.42,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N524",
+    "temp_c": 69.0,
+    "vbus_v": 5.27,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N525",
+    "temp_c": 45.0,
+    "vbus_v": 4.73,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N526",
+    "temp_c": 97.6,
+    "vbus_v": 4.11,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N527",
+    "temp_c": 43.3,
+    "vbus_v": 4.4,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N528",
+    "temp_c": 99.2,
+    "vbus_v": 5.22,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N529",
+    "temp_c": 84.6,
+    "vbus_v": 4.9,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N530",
+    "temp_c": 70.6,
+    "vbus_v": 5.36,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N531",
+    "temp_c": 53.9,
+    "vbus_v": 5.38,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N532",
+    "temp_c": 81.0,
+    "vbus_v": 4.01,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N533",
+    "temp_c": 81.3,
+    "vbus_v": 5.9,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N534",
+    "temp_c": 85.3,
+    "vbus_v": 4.99,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N535",
+    "temp_c": 76.1,
+    "vbus_v": 5.0,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N536",
+    "temp_c": 80.7,
+    "vbus_v": 5.75,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N537",
+    "temp_c": 58.1,
+    "vbus_v": 4.17,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N538",
+    "temp_c": 40.6,
+    "vbus_v": 5.87,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N539",
+    "temp_c": 48.5,
+    "vbus_v": 4.05,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N540",
+    "temp_c": 61.6,
+    "vbus_v": 5.65,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N541",
+    "temp_c": 85.3,
+    "vbus_v": 5.95,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N542",
+    "temp_c": 78.5,
+    "vbus_v": 5.72,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N543",
+    "temp_c": 56.4,
+    "vbus_v": 4.99,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N544",
+    "temp_c": 35.6,
+    "vbus_v": 4.97,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N545",
+    "temp_c": 63.2,
+    "vbus_v": 5.33,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N546",
+    "temp_c": 92.9,
+    "vbus_v": 5.94,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N547",
+    "temp_c": 87.3,
+    "vbus_v": 5.95,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N548",
+    "temp_c": 39.6,
+    "vbus_v": 5.53,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N549",
+    "temp_c": 93.0,
+    "vbus_v": 5.09,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N550",
+    "temp_c": 79.5,
+    "vbus_v": 4.61,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N551",
+    "temp_c": 53.6,
+    "vbus_v": 4.88,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N552",
+    "temp_c": 35.4,
+    "vbus_v": 4.45,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N553",
+    "temp_c": 57.1,
+    "vbus_v": 4.98,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N554",
+    "temp_c": 59.8,
+    "vbus_v": 5.69,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N555",
+    "temp_c": 66.8,
+    "vbus_v": 5.37,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N556",
+    "temp_c": 35.3,
+    "vbus_v": 4.68,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N557",
+    "temp_c": 49.4,
+    "vbus_v": 5.32,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N558",
+    "temp_c": 41.2,
+    "vbus_v": 5.15,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N559",
+    "temp_c": 74.5,
+    "vbus_v": 5.22,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N560",
+    "temp_c": 83.5,
+    "vbus_v": 4.76,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N561",
+    "temp_c": 83.0,
+    "vbus_v": 5.93,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N562",
+    "temp_c": 94.5,
+    "vbus_v": 4.1,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N563",
+    "temp_c": 41.4,
+    "vbus_v": 5.27,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N564",
+    "temp_c": 79.0,
+    "vbus_v": 5.29,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N565",
+    "temp_c": 90.7,
+    "vbus_v": 5.45,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N566",
+    "temp_c": 44.1,
+    "vbus_v": 4.62,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N567",
+    "temp_c": 73.9,
+    "vbus_v": 5.63,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N568",
+    "temp_c": 99.1,
+    "vbus_v": 4.35,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N569",
+    "temp_c": 54.3,
+    "vbus_v": 5.27,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N570",
+    "temp_c": 65.8,
+    "vbus_v": 4.1,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N571",
+    "temp_c": 79.0,
+    "vbus_v": 4.15,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N572",
+    "temp_c": 45.2,
+    "vbus_v": 5.5,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N573",
+    "temp_c": 40.1,
+    "vbus_v": 5.38,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N574",
+    "temp_c": 66.4,
+    "vbus_v": 5.67,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N575",
+    "temp_c": 50.7,
+    "vbus_v": 5.51,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N576",
+    "temp_c": 74.7,
+    "vbus_v": 4.04,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N577",
+    "temp_c": 97.2,
+    "vbus_v": 5.78,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N578",
+    "temp_c": 37.3,
+    "vbus_v": 4.14,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N579",
+    "temp_c": 41.7,
+    "vbus_v": 4.94,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N580",
+    "temp_c": 48.8,
+    "vbus_v": 4.87,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N581",
+    "temp_c": 64.0,
+    "vbus_v": 4.26,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N582",
+    "temp_c": 65.9,
+    "vbus_v": 4.91,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N583",
+    "temp_c": 42.1,
+    "vbus_v": 5.86,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N584",
+    "temp_c": 48.8,
+    "vbus_v": 4.79,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N585",
+    "temp_c": 37.1,
+    "vbus_v": 4.42,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N586",
+    "temp_c": 64.6,
+    "vbus_v": 5.56,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N587",
+    "temp_c": 76.3,
+    "vbus_v": 5.42,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N588",
+    "temp_c": 45.4,
+    "vbus_v": 4.03,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N589",
+    "temp_c": 38.8,
+    "vbus_v": 4.81,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N590",
+    "temp_c": 75.2,
+    "vbus_v": 5.36,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N591",
+    "temp_c": 64.0,
+    "vbus_v": 4.25,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N592",
+    "temp_c": 100.0,
+    "vbus_v": 4.64,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N593",
+    "temp_c": 76.2,
+    "vbus_v": 4.93,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N594",
+    "temp_c": 73.0,
+    "vbus_v": 5.41,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N595",
+    "temp_c": 69.4,
+    "vbus_v": 5.75,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N596",
+    "temp_c": 59.0,
+    "vbus_v": 4.1,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N597",
+    "temp_c": 86.3,
+    "vbus_v": 5.83,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N598",
+    "temp_c": 80.5,
+    "vbus_v": 5.11,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N599",
+    "temp_c": 40.1,
+    "vbus_v": 5.0,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N600",
+    "temp_c": 73.8,
+    "vbus_v": 4.89,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N601",
+    "temp_c": 45.0,
+    "vbus_v": 4.79,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N602",
+    "temp_c": 98.3,
+    "vbus_v": 5.44,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N603",
+    "temp_c": 64.0,
+    "vbus_v": 4.23,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N604",
+    "temp_c": 63.6,
+    "vbus_v": 5.97,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N605",
+    "temp_c": 47.5,
+    "vbus_v": 4.48,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N606",
+    "temp_c": 72.3,
+    "vbus_v": 5.75,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N607",
+    "temp_c": 70.8,
+    "vbus_v": 4.87,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N608",
+    "temp_c": 53.3,
+    "vbus_v": 5.55,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N609",
+    "temp_c": 67.9,
+    "vbus_v": 5.81,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N610",
+    "temp_c": 63.7,
+    "vbus_v": 4.8,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N611",
+    "temp_c": 64.1,
+    "vbus_v": 4.44,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N612",
+    "temp_c": 58.4,
+    "vbus_v": 4.07,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N613",
+    "temp_c": 47.0,
+    "vbus_v": 5.31,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N614",
+    "temp_c": 77.8,
+    "vbus_v": 4.44,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N615",
+    "temp_c": 56.2,
+    "vbus_v": 4.0,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N616",
+    "temp_c": 63.9,
+    "vbus_v": 5.76,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N617",
+    "temp_c": 60.3,
+    "vbus_v": 4.78,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N618",
+    "temp_c": 89.9,
+    "vbus_v": 4.99,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N619",
+    "temp_c": 88.3,
+    "vbus_v": 5.43,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N620",
+    "temp_c": 47.7,
+    "vbus_v": 5.44,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N621",
+    "temp_c": 59.6,
+    "vbus_v": 5.45,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N622",
+    "temp_c": 39.3,
+    "vbus_v": 5.99,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N623",
+    "temp_c": 55.7,
+    "vbus_v": 5.27,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N624",
+    "temp_c": 63.8,
+    "vbus_v": 4.52,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N625",
+    "temp_c": 38.6,
+    "vbus_v": 4.14,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N626",
+    "temp_c": 82.2,
+    "vbus_v": 4.65,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N627",
+    "temp_c": 67.0,
+    "vbus_v": 4.12,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N628",
+    "temp_c": 64.6,
+    "vbus_v": 4.49,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N629",
+    "temp_c": 47.9,
+    "vbus_v": 5.29,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N630",
+    "temp_c": 70.0,
+    "vbus_v": 4.08,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N631",
+    "temp_c": 38.3,
+    "vbus_v": 5.28,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N632",
+    "temp_c": 86.2,
+    "vbus_v": 4.7,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N633",
+    "temp_c": 73.4,
+    "vbus_v": 4.24,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N634",
+    "temp_c": 62.9,
+    "vbus_v": 5.26,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N635",
+    "temp_c": 66.4,
+    "vbus_v": 5.85,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N636",
+    "temp_c": 50.7,
+    "vbus_v": 5.95,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N637",
+    "temp_c": 37.6,
+    "vbus_v": 5.46,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N638",
+    "temp_c": 61.9,
+    "vbus_v": 5.5,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N639",
+    "temp_c": 73.1,
+    "vbus_v": 5.06,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N640",
+    "temp_c": 66.2,
+    "vbus_v": 5.8,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N641",
+    "temp_c": 88.9,
+    "vbus_v": 5.07,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N642",
+    "temp_c": 48.8,
+    "vbus_v": 5.87,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N643",
+    "temp_c": 71.2,
+    "vbus_v": 4.46,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N644",
+    "temp_c": 78.0,
+    "vbus_v": 5.67,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N645",
+    "temp_c": 77.8,
+    "vbus_v": 4.49,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N646",
+    "temp_c": 36.9,
+    "vbus_v": 5.62,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N647",
+    "temp_c": 46.8,
+    "vbus_v": 4.31,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N648",
+    "temp_c": 61.3,
+    "vbus_v": 4.22,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N649",
+    "temp_c": 83.8,
+    "vbus_v": 4.28,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N650",
+    "temp_c": 94.8,
+    "vbus_v": 4.58,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N651",
+    "temp_c": 90.4,
+    "vbus_v": 4.8,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N652",
+    "temp_c": 61.8,
+    "vbus_v": 5.88,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N653",
+    "temp_c": 39.1,
+    "vbus_v": 4.55,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N654",
+    "temp_c": 44.1,
+    "vbus_v": 4.22,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N655",
+    "temp_c": 55.7,
+    "vbus_v": 5.54,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N656",
+    "temp_c": 58.9,
+    "vbus_v": 4.39,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N657",
+    "temp_c": 66.7,
+    "vbus_v": 4.77,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N658",
+    "temp_c": 76.2,
+    "vbus_v": 4.04,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N659",
+    "temp_c": 92.4,
+    "vbus_v": 4.12,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N660",
+    "temp_c": 89.6,
+    "vbus_v": 5.29,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N661",
+    "temp_c": 71.0,
+    "vbus_v": 5.15,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N662",
+    "temp_c": 57.5,
+    "vbus_v": 4.37,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N663",
+    "temp_c": 69.7,
+    "vbus_v": 4.12,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N664",
+    "temp_c": 77.0,
+    "vbus_v": 5.5,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N665",
+    "temp_c": 47.7,
+    "vbus_v": 4.47,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N666",
+    "temp_c": 47.6,
+    "vbus_v": 4.09,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N667",
+    "temp_c": 88.3,
+    "vbus_v": 5.79,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N668",
+    "temp_c": 80.3,
+    "vbus_v": 5.05,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N669",
+    "temp_c": 42.5,
+    "vbus_v": 5.18,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N670",
+    "temp_c": 98.6,
+    "vbus_v": 4.97,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N671",
+    "temp_c": 37.2,
+    "vbus_v": 5.14,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N672",
+    "temp_c": 45.2,
+    "vbus_v": 4.07,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N673",
+    "temp_c": 68.9,
+    "vbus_v": 5.91,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N674",
+    "temp_c": 83.5,
+    "vbus_v": 5.59,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N675",
+    "temp_c": 76.3,
+    "vbus_v": 4.97,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N676",
+    "temp_c": 95.1,
+    "vbus_v": 4.93,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N677",
+    "temp_c": 36.7,
+    "vbus_v": 5.81,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N678",
+    "temp_c": 65.6,
+    "vbus_v": 4.69,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N679",
+    "temp_c": 56.6,
+    "vbus_v": 4.42,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N680",
+    "temp_c": 95.6,
+    "vbus_v": 4.72,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N681",
+    "temp_c": 91.1,
+    "vbus_v": 4.1,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N682",
+    "temp_c": 36.9,
+    "vbus_v": 4.26,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N683",
+    "temp_c": 59.2,
+    "vbus_v": 5.25,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N684",
+    "temp_c": 89.6,
+    "vbus_v": 4.89,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N685",
+    "temp_c": 85.0,
+    "vbus_v": 4.02,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N686",
+    "temp_c": 96.7,
+    "vbus_v": 4.78,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N687",
+    "temp_c": 74.0,
+    "vbus_v": 4.87,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N688",
+    "temp_c": 85.2,
+    "vbus_v": 4.04,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N689",
+    "temp_c": 95.4,
+    "vbus_v": 5.37,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N690",
+    "temp_c": 42.9,
+    "vbus_v": 5.62,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N691",
+    "temp_c": 50.7,
+    "vbus_v": 4.77,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N692",
+    "temp_c": 91.8,
+    "vbus_v": 5.19,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N693",
+    "temp_c": 65.0,
+    "vbus_v": 4.79,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N694",
+    "temp_c": 73.1,
+    "vbus_v": 5.02,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N695",
+    "temp_c": 94.3,
+    "vbus_v": 5.13,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N696",
+    "temp_c": 63.5,
+    "vbus_v": 4.99,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N697",
+    "temp_c": 81.3,
+    "vbus_v": 4.62,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N698",
+    "temp_c": 76.3,
+    "vbus_v": 5.13,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N699",
+    "temp_c": 96.9,
+    "vbus_v": 4.42,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N700",
+    "temp_c": 64.3,
+    "vbus_v": 5.36,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N701",
+    "temp_c": 65.4,
+    "vbus_v": 4.48,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N702",
+    "temp_c": 70.0,
+    "vbus_v": 5.66,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N703",
+    "temp_c": 53.0,
+    "vbus_v": 4.09,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N704",
+    "temp_c": 95.2,
+    "vbus_v": 5.08,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N705",
+    "temp_c": 73.1,
+    "vbus_v": 4.45,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N706",
+    "temp_c": 59.7,
+    "vbus_v": 4.27,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N707",
+    "temp_c": 78.3,
+    "vbus_v": 5.83,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N708",
+    "temp_c": 87.6,
+    "vbus_v": 5.63,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N709",
+    "temp_c": 45.4,
+    "vbus_v": 5.11,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N710",
+    "temp_c": 82.0,
+    "vbus_v": 5.52,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N711",
+    "temp_c": 45.1,
+    "vbus_v": 5.44,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N712",
+    "temp_c": 55.0,
+    "vbus_v": 5.98,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N713",
+    "temp_c": 82.8,
+    "vbus_v": 5.61,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N714",
+    "temp_c": 65.1,
+    "vbus_v": 5.38,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N715",
+    "temp_c": 65.8,
+    "vbus_v": 4.19,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N716",
+    "temp_c": 63.9,
+    "vbus_v": 5.92,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N717",
+    "temp_c": 97.8,
+    "vbus_v": 6.0,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N718",
+    "temp_c": 51.0,
+    "vbus_v": 4.2,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N719",
+    "temp_c": 37.4,
+    "vbus_v": 4.8,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N720",
+    "temp_c": 79.0,
+    "vbus_v": 4.29,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N721",
+    "temp_c": 82.0,
+    "vbus_v": 4.49,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N722",
+    "temp_c": 64.6,
+    "vbus_v": 4.51,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N723",
+    "temp_c": 38.1,
+    "vbus_v": 4.33,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N724",
+    "temp_c": 60.7,
+    "vbus_v": 5.19,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N725",
+    "temp_c": 61.7,
+    "vbus_v": 5.57,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N726",
+    "temp_c": 68.0,
+    "vbus_v": 4.31,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N727",
+    "temp_c": 35.5,
+    "vbus_v": 5.97,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N728",
+    "temp_c": 84.1,
+    "vbus_v": 5.46,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N729",
+    "temp_c": 69.3,
+    "vbus_v": 4.94,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N730",
+    "temp_c": 36.1,
+    "vbus_v": 4.52,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N731",
+    "temp_c": 61.5,
+    "vbus_v": 4.42,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N732",
+    "temp_c": 44.3,
+    "vbus_v": 4.78,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N733",
+    "temp_c": 79.5,
+    "vbus_v": 4.27,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N734",
+    "temp_c": 57.9,
+    "vbus_v": 5.38,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N735",
+    "temp_c": 74.7,
+    "vbus_v": 5.28,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N736",
+    "temp_c": 72.9,
+    "vbus_v": 5.21,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N737",
+    "temp_c": 48.7,
+    "vbus_v": 5.01,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N738",
+    "temp_c": 38.5,
+    "vbus_v": 5.21,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N739",
+    "temp_c": 99.1,
+    "vbus_v": 5.96,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N740",
+    "temp_c": 99.7,
+    "vbus_v": 4.66,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N741",
+    "temp_c": 78.3,
+    "vbus_v": 4.82,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N742",
+    "temp_c": 70.2,
+    "vbus_v": 4.92,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N743",
+    "temp_c": 95.9,
+    "vbus_v": 5.2,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N744",
+    "temp_c": 89.6,
+    "vbus_v": 5.55,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N745",
+    "temp_c": 60.4,
+    "vbus_v": 4.23,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N746",
+    "temp_c": 90.8,
+    "vbus_v": 5.51,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N747",
+    "temp_c": 38.3,
+    "vbus_v": 5.99,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N748",
+    "temp_c": 47.6,
+    "vbus_v": 4.98,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N749",
+    "temp_c": 78.2,
+    "vbus_v": 4.82,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N750",
+    "temp_c": 80.4,
+    "vbus_v": 5.99,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N751",
+    "temp_c": 69.6,
+    "vbus_v": 4.57,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N752",
+    "temp_c": 59.7,
+    "vbus_v": 4.8,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N753",
+    "temp_c": 38.0,
+    "vbus_v": 5.63,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N754",
+    "temp_c": 92.2,
+    "vbus_v": 4.22,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N755",
+    "temp_c": 89.8,
+    "vbus_v": 4.48,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N756",
+    "temp_c": 66.9,
+    "vbus_v": 4.46,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N757",
+    "temp_c": 88.8,
+    "vbus_v": 5.15,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N758",
+    "temp_c": 79.3,
+    "vbus_v": 4.5,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N759",
+    "temp_c": 59.3,
+    "vbus_v": 4.7,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N760",
+    "temp_c": 51.0,
+    "vbus_v": 5.15,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N761",
+    "temp_c": 86.4,
+    "vbus_v": 4.67,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N762",
+    "temp_c": 52.3,
+    "vbus_v": 4.96,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N763",
+    "temp_c": 79.4,
+    "vbus_v": 4.28,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N764",
+    "temp_c": 47.5,
+    "vbus_v": 5.88,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N765",
+    "temp_c": 38.3,
+    "vbus_v": 4.82,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N766",
+    "temp_c": 66.5,
+    "vbus_v": 5.69,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N767",
+    "temp_c": 90.7,
+    "vbus_v": 5.99,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N768",
+    "temp_c": 87.5,
+    "vbus_v": 5.47,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N769",
+    "temp_c": 39.7,
+    "vbus_v": 4.85,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N770",
+    "temp_c": 60.7,
+    "vbus_v": 4.15,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N771",
+    "temp_c": 47.7,
+    "vbus_v": 5.82,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N772",
+    "temp_c": 58.9,
+    "vbus_v": 4.64,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N773",
+    "temp_c": 70.1,
+    "vbus_v": 4.24,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N774",
+    "temp_c": 46.3,
+    "vbus_v": 4.61,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N775",
+    "temp_c": 49.3,
+    "vbus_v": 4.35,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N776",
+    "temp_c": 94.6,
+    "vbus_v": 5.06,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N777",
+    "temp_c": 41.4,
+    "vbus_v": 5.44,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N778",
+    "temp_c": 58.1,
+    "vbus_v": 5.22,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N779",
+    "temp_c": 54.2,
+    "vbus_v": 4.68,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N780",
+    "temp_c": 90.9,
+    "vbus_v": 5.41,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N781",
+    "temp_c": 82.8,
+    "vbus_v": 4.83,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N782",
+    "temp_c": 35.4,
+    "vbus_v": 4.38,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N783",
+    "temp_c": 64.2,
+    "vbus_v": 5.19,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N784",
+    "temp_c": 35.0,
+    "vbus_v": 5.58,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N785",
+    "temp_c": 83.5,
+    "vbus_v": 5.26,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N786",
+    "temp_c": 62.1,
+    "vbus_v": 5.0,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N787",
+    "temp_c": 93.5,
+    "vbus_v": 5.97,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N788",
+    "temp_c": 96.7,
+    "vbus_v": 4.56,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N789",
+    "temp_c": 96.0,
+    "vbus_v": 4.89,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N790",
+    "temp_c": 74.5,
+    "vbus_v": 4.53,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N791",
+    "temp_c": 44.1,
+    "vbus_v": 4.25,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N792",
+    "temp_c": 77.4,
+    "vbus_v": 4.59,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N793",
+    "temp_c": 79.8,
+    "vbus_v": 4.36,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N794",
+    "temp_c": 75.1,
+    "vbus_v": 5.78,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N795",
+    "temp_c": 68.3,
+    "vbus_v": 4.68,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N796",
+    "temp_c": 40.1,
+    "vbus_v": 5.38,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N797",
+    "temp_c": 35.7,
+    "vbus_v": 4.55,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N798",
+    "temp_c": 97.0,
+    "vbus_v": 5.85,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N799",
+    "temp_c": 76.0,
+    "vbus_v": 4.09,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N800",
+    "temp_c": 98.4,
+    "vbus_v": 4.75,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N801",
+    "temp_c": 62.7,
+    "vbus_v": 4.96,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N802",
+    "temp_c": 79.6,
+    "vbus_v": 5.47,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N803",
+    "temp_c": 74.0,
+    "vbus_v": 5.76,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N804",
+    "temp_c": 44.2,
+    "vbus_v": 5.96,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N805",
+    "temp_c": 43.5,
+    "vbus_v": 4.28,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N806",
+    "temp_c": 95.1,
+    "vbus_v": 5.39,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N807",
+    "temp_c": 66.6,
+    "vbus_v": 4.27,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N808",
+    "temp_c": 98.4,
+    "vbus_v": 4.41,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N809",
+    "temp_c": 99.3,
+    "vbus_v": 5.0,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N810",
+    "temp_c": 65.9,
+    "vbus_v": 4.54,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N811",
+    "temp_c": 84.6,
+    "vbus_v": 4.52,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N812",
+    "temp_c": 93.9,
+    "vbus_v": 4.41,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N813",
+    "temp_c": 46.9,
+    "vbus_v": 4.22,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N814",
+    "temp_c": 52.2,
+    "vbus_v": 4.57,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N815",
+    "temp_c": 66.1,
+    "vbus_v": 4.17,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N816",
+    "temp_c": 59.4,
+    "vbus_v": 5.58,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N817",
+    "temp_c": 37.9,
+    "vbus_v": 5.01,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N818",
+    "temp_c": 41.6,
+    "vbus_v": 4.93,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N819",
+    "temp_c": 85.9,
+    "vbus_v": 5.27,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N820",
+    "temp_c": 60.0,
+    "vbus_v": 4.32,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N821",
+    "temp_c": 82.7,
+    "vbus_v": 4.95,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N822",
+    "temp_c": 73.3,
+    "vbus_v": 5.52,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N823",
+    "temp_c": 85.2,
+    "vbus_v": 4.21,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N824",
+    "temp_c": 46.4,
+    "vbus_v": 5.63,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N825",
+    "temp_c": 44.2,
+    "vbus_v": 4.34,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N826",
+    "temp_c": 91.8,
+    "vbus_v": 5.86,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N827",
+    "temp_c": 63.4,
+    "vbus_v": 5.41,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N828",
+    "temp_c": 64.0,
+    "vbus_v": 4.97,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N829",
+    "temp_c": 92.2,
+    "vbus_v": 5.97,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N830",
+    "temp_c": 99.1,
+    "vbus_v": 5.37,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N831",
+    "temp_c": 85.5,
+    "vbus_v": 4.17,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N832",
+    "temp_c": 41.4,
+    "vbus_v": 4.98,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N833",
+    "temp_c": 57.6,
+    "vbus_v": 5.07,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N834",
+    "temp_c": 42.8,
+    "vbus_v": 4.6,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N835",
+    "temp_c": 45.6,
+    "vbus_v": 5.4,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N836",
+    "temp_c": 46.4,
+    "vbus_v": 5.47,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N837",
+    "temp_c": 52.0,
+    "vbus_v": 4.87,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N838",
+    "temp_c": 48.2,
+    "vbus_v": 5.15,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N839",
+    "temp_c": 37.0,
+    "vbus_v": 4.55,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N840",
+    "temp_c": 63.2,
+    "vbus_v": 5.56,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N841",
+    "temp_c": 52.5,
+    "vbus_v": 4.37,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N842",
+    "temp_c": 47.7,
+    "vbus_v": 5.25,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N843",
+    "temp_c": 60.7,
+    "vbus_v": 4.67,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N844",
+    "temp_c": 50.5,
+    "vbus_v": 5.76,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N845",
+    "temp_c": 85.4,
+    "vbus_v": 5.59,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N846",
+    "temp_c": 85.6,
+    "vbus_v": 5.55,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N847",
+    "temp_c": 94.1,
+    "vbus_v": 4.69,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N848",
+    "temp_c": 78.1,
+    "vbus_v": 4.69,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N849",
+    "temp_c": 53.2,
+    "vbus_v": 5.32,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N850",
+    "temp_c": 98.8,
+    "vbus_v": 4.93,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N851",
+    "temp_c": 64.8,
+    "vbus_v": 4.07,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N852",
+    "temp_c": 62.9,
+    "vbus_v": 5.92,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N853",
+    "temp_c": 55.3,
+    "vbus_v": 5.13,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N854",
+    "temp_c": 44.3,
+    "vbus_v": 5.46,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N855",
+    "temp_c": 40.4,
+    "vbus_v": 5.9,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N856",
+    "temp_c": 65.3,
+    "vbus_v": 5.15,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N857",
+    "temp_c": 85.3,
+    "vbus_v": 4.8,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N858",
+    "temp_c": 54.7,
+    "vbus_v": 5.33,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N859",
+    "temp_c": 86.5,
+    "vbus_v": 4.49,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N860",
+    "temp_c": 51.5,
+    "vbus_v": 5.01,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N861",
+    "temp_c": 46.6,
+    "vbus_v": 4.16,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N862",
+    "temp_c": 56.0,
+    "vbus_v": 4.9,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N863",
+    "temp_c": 51.1,
+    "vbus_v": 4.43,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N864",
+    "temp_c": 75.1,
+    "vbus_v": 5.51,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N865",
+    "temp_c": 93.5,
+    "vbus_v": 5.61,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N866",
+    "temp_c": 87.9,
+    "vbus_v": 5.51,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N867",
+    "temp_c": 70.4,
+    "vbus_v": 5.52,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N868",
+    "temp_c": 91.5,
+    "vbus_v": 5.8,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N869",
+    "temp_c": 62.8,
+    "vbus_v": 4.66,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N870",
+    "temp_c": 89.1,
+    "vbus_v": 5.14,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N871",
+    "temp_c": 70.0,
+    "vbus_v": 4.29,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N872",
+    "temp_c": 66.5,
+    "vbus_v": 5.76,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N873",
+    "temp_c": 77.1,
+    "vbus_v": 4.09,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N874",
+    "temp_c": 75.8,
+    "vbus_v": 4.22,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N875",
+    "temp_c": 62.0,
+    "vbus_v": 4.84,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N876",
+    "temp_c": 60.1,
+    "vbus_v": 4.52,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N877",
+    "temp_c": 89.6,
+    "vbus_v": 5.17,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N878",
+    "temp_c": 69.8,
+    "vbus_v": 4.55,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N879",
+    "temp_c": 65.9,
+    "vbus_v": 4.39,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N880",
+    "temp_c": 70.0,
+    "vbus_v": 4.8,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N881",
+    "temp_c": 96.4,
+    "vbus_v": 5.62,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N882",
+    "temp_c": 36.6,
+    "vbus_v": 5.69,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N883",
+    "temp_c": 46.7,
+    "vbus_v": 4.23,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N884",
+    "temp_c": 64.0,
+    "vbus_v": 5.5,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N885",
+    "temp_c": 97.8,
+    "vbus_v": 5.25,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N886",
+    "temp_c": 43.9,
+    "vbus_v": 4.84,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N887",
+    "temp_c": 95.3,
+    "vbus_v": 5.17,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N888",
+    "temp_c": 79.3,
+    "vbus_v": 4.26,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N889",
+    "temp_c": 82.1,
+    "vbus_v": 4.59,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N890",
+    "temp_c": 81.4,
+    "vbus_v": 5.8,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N891",
+    "temp_c": 37.2,
+    "vbus_v": 4.38,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N892",
+    "temp_c": 78.9,
+    "vbus_v": 4.09,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N893",
+    "temp_c": 59.8,
+    "vbus_v": 4.62,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N894",
+    "temp_c": 57.9,
+    "vbus_v": 5.46,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N895",
+    "temp_c": 74.1,
+    "vbus_v": 4.25,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N896",
+    "temp_c": 78.5,
+    "vbus_v": 4.54,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N897",
+    "temp_c": 90.8,
+    "vbus_v": 5.75,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N898",
+    "temp_c": 55.7,
+    "vbus_v": 4.1,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N899",
+    "temp_c": 78.4,
+    "vbus_v": 5.53,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N900",
+    "temp_c": 74.0,
+    "vbus_v": 4.76,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N901",
+    "temp_c": 93.0,
+    "vbus_v": 5.06,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N902",
+    "temp_c": 48.4,
+    "vbus_v": 4.32,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N903",
+    "temp_c": 76.0,
+    "vbus_v": 5.22,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N904",
+    "temp_c": 76.6,
+    "vbus_v": 5.32,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N905",
+    "temp_c": 89.7,
+    "vbus_v": 5.61,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N906",
+    "temp_c": 63.9,
+    "vbus_v": 5.68,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N907",
+    "temp_c": 81.0,
+    "vbus_v": 4.06,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N908",
+    "temp_c": 41.9,
+    "vbus_v": 5.61,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N909",
+    "temp_c": 41.6,
+    "vbus_v": 4.73,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N910",
+    "temp_c": 58.2,
+    "vbus_v": 4.47,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N911",
+    "temp_c": 39.5,
+    "vbus_v": 5.65,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N912",
+    "temp_c": 71.6,
+    "vbus_v": 5.9,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N913",
+    "temp_c": 43.1,
+    "vbus_v": 5.57,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N914",
+    "temp_c": 80.0,
+    "vbus_v": 4.19,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N915",
+    "temp_c": 79.2,
+    "vbus_v": 5.11,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N916",
+    "temp_c": 98.1,
+    "vbus_v": 5.83,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N917",
+    "temp_c": 57.5,
+    "vbus_v": 5.38,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N918",
+    "temp_c": 35.2,
+    "vbus_v": 5.51,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N919",
+    "temp_c": 37.4,
+    "vbus_v": 5.84,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N920",
+    "temp_c": 88.2,
+    "vbus_v": 5.9,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N921",
+    "temp_c": 75.9,
+    "vbus_v": 5.37,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N922",
+    "temp_c": 35.4,
+    "vbus_v": 4.01,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N923",
+    "temp_c": 73.9,
+    "vbus_v": 5.94,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N924",
+    "temp_c": 74.0,
+    "vbus_v": 5.13,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N925",
+    "temp_c": 56.8,
+    "vbus_v": 4.68,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N926",
+    "temp_c": 72.0,
+    "vbus_v": 4.67,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N927",
+    "temp_c": 80.8,
+    "vbus_v": 5.71,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N928",
+    "temp_c": 75.1,
+    "vbus_v": 4.79,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N929",
+    "temp_c": 80.1,
+    "vbus_v": 4.68,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N930",
+    "temp_c": 39.8,
+    "vbus_v": 4.72,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N931",
+    "temp_c": 95.1,
+    "vbus_v": 5.77,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N932",
+    "temp_c": 93.3,
+    "vbus_v": 4.02,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N933",
+    "temp_c": 66.7,
+    "vbus_v": 5.14,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N934",
+    "temp_c": 93.3,
+    "vbus_v": 5.77,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N935",
+    "temp_c": 95.9,
+    "vbus_v": 4.92,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N936",
+    "temp_c": 53.2,
+    "vbus_v": 4.57,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N937",
+    "temp_c": 41.8,
+    "vbus_v": 4.86,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N938",
+    "temp_c": 96.6,
+    "vbus_v": 5.69,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N939",
+    "temp_c": 63.6,
+    "vbus_v": 5.75,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N940",
+    "temp_c": 47.8,
+    "vbus_v": 5.85,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N941",
+    "temp_c": 52.3,
+    "vbus_v": 4.36,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N942",
+    "temp_c": 51.0,
+    "vbus_v": 5.62,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N943",
+    "temp_c": 64.6,
+    "vbus_v": 4.67,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N944",
+    "temp_c": 70.6,
+    "vbus_v": 5.38,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N945",
+    "temp_c": 50.0,
+    "vbus_v": 4.37,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N946",
+    "temp_c": 75.3,
+    "vbus_v": 5.35,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N947",
+    "temp_c": 73.6,
+    "vbus_v": 5.6,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N948",
+    "temp_c": 98.1,
+    "vbus_v": 4.71,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N949",
+    "temp_c": 61.2,
+    "vbus_v": 5.99,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N950",
+    "temp_c": 95.7,
+    "vbus_v": 5.03,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N951",
+    "temp_c": 35.8,
+    "vbus_v": 4.66,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N952",
+    "temp_c": 47.4,
+    "vbus_v": 5.74,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N953",
+    "temp_c": 39.2,
+    "vbus_v": 4.62,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N954",
+    "temp_c": 98.3,
+    "vbus_v": 4.67,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N955",
+    "temp_c": 98.9,
+    "vbus_v": 5.95,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N956",
+    "temp_c": 45.1,
+    "vbus_v": 5.41,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N957",
+    "temp_c": 44.2,
+    "vbus_v": 4.57,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N958",
+    "temp_c": 55.8,
+    "vbus_v": 6.0,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N959",
+    "temp_c": 45.5,
+    "vbus_v": 5.19,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N960",
+    "temp_c": 76.6,
+    "vbus_v": 4.12,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N961",
+    "temp_c": 75.6,
+    "vbus_v": 4.19,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N962",
+    "temp_c": 67.6,
+    "vbus_v": 5.55,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N963",
+    "temp_c": 58.3,
+    "vbus_v": 5.04,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N964",
+    "temp_c": 97.9,
+    "vbus_v": 4.19,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N965",
+    "temp_c": 89.0,
+    "vbus_v": 4.6,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N966",
+    "temp_c": 37.1,
+    "vbus_v": 5.34,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N967",
+    "temp_c": 46.9,
+    "vbus_v": 5.36,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N968",
+    "temp_c": 47.3,
+    "vbus_v": 5.02,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N969",
+    "temp_c": 83.4,
+    "vbus_v": 4.2,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N970",
+    "temp_c": 62.3,
+    "vbus_v": 5.38,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N971",
+    "temp_c": 94.1,
+    "vbus_v": 4.08,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N972",
+    "temp_c": 53.5,
+    "vbus_v": 5.02,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N973",
+    "temp_c": 56.1,
+    "vbus_v": 5.53,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N974",
+    "temp_c": 99.8,
+    "vbus_v": 4.69,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N975",
+    "temp_c": 46.7,
+    "vbus_v": 4.71,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N976",
+    "temp_c": 35.1,
+    "vbus_v": 5.87,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N977",
+    "temp_c": 62.4,
+    "vbus_v": 5.63,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N978",
+    "temp_c": 45.0,
+    "vbus_v": 4.88,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N979",
+    "temp_c": 63.2,
+    "vbus_v": 5.34,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N980",
+    "temp_c": 74.2,
+    "vbus_v": 5.41,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N981",
+    "temp_c": 81.5,
+    "vbus_v": 4.74,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N982",
+    "temp_c": 91.6,
+    "vbus_v": 5.67,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N983",
+    "temp_c": 51.6,
+    "vbus_v": 4.71,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N984",
+    "temp_c": 59.7,
+    "vbus_v": 4.45,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N985",
+    "temp_c": 75.8,
+    "vbus_v": 5.68,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N986",
+    "temp_c": 46.0,
+    "vbus_v": 5.47,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N987",
+    "temp_c": 50.8,
+    "vbus_v": 4.48,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N988",
+    "temp_c": 67.6,
+    "vbus_v": 4.62,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N989",
+    "temp_c": 65.8,
+    "vbus_v": 5.56,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N990",
+    "temp_c": 80.2,
+    "vbus_v": 4.14,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N991",
+    "temp_c": 62.0,
+    "vbus_v": 4.74,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N992",
+    "temp_c": 36.4,
+    "vbus_v": 4.23,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N993",
+    "temp_c": 65.7,
+    "vbus_v": 4.78,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N994",
+    "temp_c": 91.1,
+    "vbus_v": 5.93,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N995",
+    "temp_c": 99.3,
+    "vbus_v": 5.84,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N996",
+    "temp_c": 99.1,
+    "vbus_v": 5.28,
+    "status": "thermal_alert"
+  },
+  {
+    "node": "ESP32-N997",
+    "temp_c": 37.1,
+    "vbus_v": 5.81,
+    "status": "bus_alert"
+  },
+  {
+    "node": "ESP32-N998",
+    "temp_c": 42.9,
+    "vbus_v": 4.48,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N999",
+    "temp_c": 53.9,
+    "vbus_v": 4.67,
+    "status": "ok"
+  },
+  {
+    "node": "ESP32-N1000",
+    "temp_c": 38.6,
+    "vbus_v": 4.86,
+    "status": "ok"
+  }
+]
