@@ -12,10 +12,10 @@ DEFAULT_DB_DIR = Path(__file__).resolve().parent / "chroma_db"
 
 def chunk_text(text: str, chunk_size: int = 500, overlap: int = 50) -> list[str]:
     """Split text into overlapping character chunks."""
-    if chunk_size <= 0:
-        raise ValueError("chunk_size must be positive.")
-    if overlap < 0 or overlap >= chunk_size:
-        raise ValueError("overlap must be >= 0 and < chunk_size.")
+    if isinstance(chunk_size, bool) or not isinstance(chunk_size, int) or chunk_size <= 0:
+        raise ValueError("chunk_size must be a positive integer.")
+    if isinstance(overlap, bool) or not isinstance(overlap, int) or overlap < 0 or overlap >= chunk_size:
+        raise ValueError("overlap must be an integer >= 0 and < chunk_size.")
     clean = " ".join(text.split())
     if not clean:
         return []

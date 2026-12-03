@@ -120,3 +120,47 @@ def test_iot_agent_self_heal_and_recall(tmp_path: Path):
     r2 = run_agent(goal, workdir=tmp_path, mock_llm=True)
     assert r2["recalled"] >= 1
     assert r2["steps"] < r1["steps"]
+
+
+def test_extreme_constraints_and_boundaries(tmp_path: Path):
+    from capstone_1_iot.memory import EpisodicMemory
+    from capstone_1_iot.tools import query_specs
+
+    data_dir = tmp_path / "data"
+    data_dir.mkdir()
+    # 0.0 V dead-rail brownout is valid and flagged as CRITICAL, not quarantined
+    rows = [
+        {"node_id": "N-DEAD", "bus_v": 0.0, "vds_peak_v": 0.0, "temp_c": -50.0},
+        {"node_id": "N-NEG", "bus_v": -0.1, "vds_peak_v": 10.0, "temp_c": 25.0},
+    ]
+    (data_dir / "fleet_telemetry.json").write_text(json.dumps(rows), encoding="utf-8")
+    (data_dir / "bad_utf8.json").write_bytes(b"\xff\xfe\x00")
+
+    sev = classify_fleet_severity(tmp_path)
+    assert sev["ok"] is True and sev["valid_count"] == 1 and sev["quarantined_count"] == 1
+    assert "N-DEAD" in sev["tiers"]["CRITICAL"]
+
+    bad_utf8 = read_telemetry(tmp_path, "data/bad_utf8.json")
+    assert bad_utf8["ok"] is False and bad_utf8["error"] == "UnicodeDecodeError"
+
+    # write_report & query_specs extreme inputs
+    assert write_report(tmp_path, "", "x")["ok"] is False
+    assert write_report(tmp_path, "data", "x")["error"] == "IsADirectoryError"
+    assert write_report(tmp_path, "out/x.md", None)["error"] == "TypeError"  # type: ignore[arg-type]
+    assert query_specs(tmp_path, "")["hits"] == []
+    assert query_specs(tmp_path, "MOSFET", top_k=True)["hits"] == []  # type: ignore[arg-type]
+
+    # calculate_thermal_derating parameter bounds
+    assert calculate_thermal_derating(tmp_path, 40.0, i_rated_a=-1.0)["ok"] is False
+    assert calculate_thermal_derating(tmp_path, 40.0, t_ref_c=150.0, t_max_c=150.0)["ok"] is False
+    assert calculate_thermal_derating(tmp_path, 40.0, i_rated_a="NaN")["ok"] is False  # type: ignore[arg-type]
+
+    # Tight max_steps=5 still writes accurate report with faults & quarantine counts
+    tight = run_agent("Audit", workdir=tmp_path, max_steps=5, mock_llm=True)
+    assert tight["steps"] == 5
+    report = (tmp_path / "out" / "iot_report.md").read_text(encoding="utf-8")
+    assert "N-DEAD" in report and "Quarantined Corrupt Rows**: 1" in report
+
+    mem = EpisodicMemory(tmp_path / "capstone_memory")
+    assert mem.recall("") == []
+    assert mem.recall("Audit", top_k=0) == []

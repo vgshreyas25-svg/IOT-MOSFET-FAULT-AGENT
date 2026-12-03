@@ -143,6 +143,13 @@ def _get_sanitized_telemetry(
 
     try:
         raw = json.loads(target.read_text(encoding="utf-8"))
+    except UnicodeDecodeError as exc:
+        return None, None, None, None, {
+            "ok": False,
+            "error": "UnicodeDecodeError",
+            "error_type": "UnicodeDecodeError",
+            "detail": f"Invalid UTF-8 in '{filepath}': {exc}",
+        }
     except json.JSONDecodeError as exc:
         return None, None, None, None, {
             "ok": False,
@@ -199,7 +206,13 @@ def query_specs(
     max_distance: float = 1.65,
 ) -> dict:
     """Query indexed MOSFET and thermal derating specifications from ChromaDB."""
-    if not isinstance(query_text, str) or not query_text.strip() or top_k <= 0:
+    if (
+        not isinstance(query_text, str)
+        or not query_text.strip()
+        or isinstance(top_k, bool)
+        or not isinstance(top_k, int)
+        or top_k <= 0
+    ):
         return {"ok": True, "hits": []}
     try:
         client = get_chroma_client(workdir / "capstone_memory")
@@ -230,10 +243,16 @@ def query_specs(
 
 def write_report(workdir: Path, filepath: str, content: str) -> dict:
     """Write a Markdown audit report to a workspace-safe path."""
+    if not isinstance(filepath, str) or not filepath.strip():
+        return {"ok": False, "error": "ValueError", "error_type": "ValueError", "detail": "filepath must be a non-empty string."}
+    if not isinstance(content, str):
+        return {"ok": False, "error": "TypeError", "error_type": "TypeError", "detail": "content must be a string."}
     target, err = _resolve_safe_path(workdir, filepath)
     if err is not None:
         return err
     assert target is not None
+    if target.is_dir():
+        return {"ok": False, "error": "IsADirectoryError", "error_type": "IsADirectoryError", "detail": f"'{filepath}' is a directory."}
     try:
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(content, encoding="utf-8")
@@ -256,13 +275,20 @@ def calculate_thermal_derating(
 ) -> dict:
     """Calculate linear MOSFET current derating above 25 C with clamped physical bounds."""
     del workdir  # Unused; kept for uniform TOOL_REGISTRY(workdir, **args) dispatch.
-    defect = _classify_metric_defect(temp_c)
-    if defect is not None or float(temp_c) < -50.0:
+    for param_name, val in (("temp_c", temp_c), ("i_rated_a", i_rated_a), ("t_ref_c", t_ref_c), ("t_max_c", t_max_c)):
+        if _classify_metric_defect(val) is not None:
+            return {
+                "ok": False,
+                "error": "ValueError",
+                "error_type": "ValueError",
+                "detail": f"Invalid {param_name} reading: {val!r}",
+            }
+    if float(temp_c) < -50.0 or float(i_rated_a) < 0.0 or float(t_max_c) <= float(t_ref_c):
         return {
             "ok": False,
             "error": "ValueError",
             "error_type": "ValueError",
-            "detail": f"Invalid temperature reading: {temp_c!r}",
+            "detail": f"Out-of-range derating inputs: temp_c={temp_c!r}, i_rated_a={i_rated_a!r}, t_ref_c={t_ref_c!r}, t_max_c={t_max_c!r}",
         }
 
     t_val = float(temp_c)

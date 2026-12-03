@@ -27,6 +27,8 @@ class EpisodicMemory:
         return doc_id
 
     def recall(self, goal: str, top_k: int = 2, max_distance: float = 1.55) -> list[dict]:
+        if not isinstance(goal, str) or not goal.strip() or top_k <= 0:
+            return []
         total = self.col.count()
         if total == 0:
             return []

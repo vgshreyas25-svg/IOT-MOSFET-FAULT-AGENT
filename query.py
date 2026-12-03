@@ -18,11 +18,11 @@ def retrieve_context(
     question: str,
     db_dir: Path = DEFAULT_DB_DIR,
     top_k: int = 3,
-    max_distance: float = 1.65,
+    max_distance: float = 1.30,
     collection_name: str = "ece_knowledge",
 ) -> list[dict]:
     """Query ChromaDB and keep chunks within the max distance cap."""
-    if not question.strip() or top_k <= 0:
+    if not isinstance(question, str) or not question.strip() or isinstance(top_k, bool) or not isinstance(top_k, int) or top_k <= 0:
         return []
     client = chromadb.PersistentClient(path=str(db_dir))
     collection = client.get_or_create_collection(collection_name)
@@ -44,7 +44,7 @@ def retrieve_context(
 
 def synthesize_answer(question: str, chunks: list[dict], mock_llm: bool = False) -> str:
     """Write a cited answer using only retrieved text chunks."""
-    if not chunks:
+    if not isinstance(question, str) or not question.strip() or not chunks:
         return "Insufficient evidence in the indexed knowledge base to answer that question."
 
     context_block = "\n\n".join(f"[{c['source']}] (dist={c['distance']}): {c['text']}" for c in chunks)
@@ -62,9 +62,10 @@ def synthesize_answer(question: str, chunks: list[dict], mock_llm: bool = False)
             {
                 "role": "system",
                 "content": (
-                    "Answer strictly using the provided technical context. "
+                    "Answer strictly using ONLY the provided technical context. "
                     "Cite the source filename in brackets, e.g. [irf540n_mosfet.md]. "
-                    "If context is missing, say 'Insufficient evidence'."
+                    "If the provided context does not directly answer the question, respond ONLY with "
+                    "'Insufficient evidence in the indexed knowledge base to answer that question.'"
                 ),
             },
             {"role": "user", "content": f"Context:\n{context_block}\n\nQuestion: {question}"},

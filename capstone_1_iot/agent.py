@@ -92,12 +92,20 @@ def _llm_decide(goal: str, trace: list[dict], precedents: list[dict]) -> dict:
             ]
             req_body["max_tokens"] = 1200
 
-        resp = requests.post(
-            "https://api.groq.com/openai/v1/chat/completions",
-            headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
-            json=req_body,
-            timeout=30,
-        )
+        try:
+            resp = requests.post(
+                "https://api.groq.com/openai/v1/chat/completions",
+                headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
+                json=req_body,
+                timeout=30,
+            )
+        except requests.RequestException as exc:
+            last_exc = exc
+            if attempt < 3:
+                time.sleep(2.0 * (attempt + 1))
+                continue
+            raise
+
         if resp.status_code == 429 and attempt < 3:
             wait_s = min(float(resp.headers.get("Retry-After", 4 * (attempt + 1))), 25.0)
             time.sleep(wait_s)
@@ -107,11 +115,11 @@ def _llm_decide(goal: str, trace: list[dict], precedents: list[dict]) -> dict:
             continue
 
         resp.raise_for_status()
-        raw = resp.json()["choices"][0]["message"]["content"].strip()
-        start, end = raw.find("{"), raw.rfind("}")
         try:
+            raw = resp.json()["choices"][0]["message"]["content"].strip()
+            start, end = raw.find("{"), raw.rfind("}")
             return json.loads(raw[start : end + 1] if start != -1 and end > start else raw)
-        except json.JSONDecodeError as exc:
+        except (KeyError, IndexError, TypeError, ValueError, json.JSONDecodeError) as exc:
             last_exc = exc
             if attempt < 3:
                 time.sleep(1.0)
@@ -150,7 +158,8 @@ def _mock_decide(
             }
         if step == 3:
             entries = [e for e in last_obs.get("entries", []) if e.endswith(".json")]
-            target = telemetry_rel if (telemetry_rel != "data/fleet_telemetry.json") else f"data/{entries[0]}" if entries else telemetry_rel
+            preferred = Path(telemetry_rel).name
+            target = telemetry_rel if preferred in entries else (f"data/{entries[0]}" if entries else telemetry_rel)
             return {
                 "thought": f"Inspect discovered file {target}.",
                 "tool": "read_telemetry",
@@ -195,11 +204,24 @@ def _mock_decide(
     derate_obs = next((r["observation"] for r in trace if r["tool"] == "calculate_thermal_derating" and r["observation"].get("ok")), {})
 
     tiers = sev_obs.get("tiers", {})
-    faults = [*tiers.get("CRITICAL", []), *tiers.get("FAULT", [])]
+    faults = (
+        [*tiers.get("CRITICAL", []), *tiers.get("FAULT", [])]
+        if sev_obs
+        else [
+            r["node_id"]
+            for r in records
+            if float(r.get("vds_peak_v", 0)) > 100.0 or float(r.get("temp_c", 0)) > 85.0 or float(r.get("bus_v", 24)) < 18.0
+        ]
+    )
+    quar_count = (
+        quar_obs.get("quarantined_count")
+        if quar_obs
+        else len(telemetry_step.get("quarantined", []))
+    )
     report = (
         "# IoT Fleet Fault Diagnosis Report\n\n"
         f"- **Valid Nodes Analyzed**: {len(records)}\n"
-        f"- **Quarantined Corrupt Rows**: {quar_obs.get('quarantined_count', 0)}\n"
+        f"- **Quarantined Corrupt Rows**: {quar_count}\n"
         f"- **Fault Nodes Detected**: {', '.join(faults) if faults else 'None'}\n"
         f"- **Severity Breakdown**: CRITICAL={tiers.get('CRITICAL', [])}, FAULT={tiers.get('FAULT', [])}, WARNING={tiers.get('WARNING', [])}\n"
         f"- **Peak Thermal Derating**: {derate_obs.get('temp_c', 'N/A')} C -> {derate_obs.get('derated_current_a', 'N/A')} A ({derate_obs.get('status', 'N/A')})\n"

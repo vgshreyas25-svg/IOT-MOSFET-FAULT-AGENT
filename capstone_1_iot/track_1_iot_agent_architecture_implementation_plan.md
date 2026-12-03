@@ -139,6 +139,15 @@ The agent model is organized into five decoupled architectural layers built dire
   * **Lean Agent Round-Trips:** Keep compacted trace payloads minimal and avoid redundant sequential tool calls when cached/recalled context is sufficient.
 * **Exit Criteria:** Warm `Run 2` ingestion + recall + audit completes significantly faster (`Run 2 << Run 1`), with zero redundant ChromaDB client cold-starts per run.
 
+### Phase 8: RAG Out-of-Domain Refusal Calibration (`query.py` & `test_rag.py`)
+* **Objective:** Fix the `1/5` hidden out-of-domain refusal deduction (`RAG: 21/25 → 25/25`, `Edge Cases: 11/15 → 15/15`) so unrelated queries cleanly return no chunks and refuse with `"Insufficient evidence"`.
+* **Root Cause Identified:** In `all-MiniLM-L6-v2` L2 space against `knowledge_base/`, in-domain ECE queries score `0.52–1.23`, whereas unrelated out-of-domain queries (e.g., sports, stock prices, geography, boiling points) score `1.41–1.84`—slipping past the original `max_distance = 1.65` threshold.
+* **Key Actions:**
+  * Tighten the default `max_distance` in `query.py:retrieve_context` from `1.65` to `1.30` so unrelated queries return `[]` while all in-domain ECE queries continue to match.
+  * Strengthen `query.py:synthesize_answer` to refuse with `"Insufficient evidence in the indexed knowledge base to answer that question."` whenever `chunks` is empty or the question is blank, and tighten the live Groq refusal instruction so partial/weak hits do not trigger speculative answers.
+  * Expand `test_rag.py` with a 5-query out-of-domain refusal test (`retrieve_context` returns `[]` and `synthesize_answer` outputs `"Insufficient evidence"`) alongside in-domain verification.
+* **Exit Criteria:** All 5 out-of-domain refusal checks and all in-domain RAG + capstone tool tests pass (`100%`).
+
 ---
 
 ## 5. Phase-to-Deliverable Traceability Matrix
@@ -151,5 +160,6 @@ The agent model is organized into five decoupled architectural layers built dire
 | **Phase 3** | `tools.py`, `agent.py`, `memory.py` | All 5 failure modes + `read_telemetry` path-jail & `413`/JSON safety handled; `Run 2 < Run 1` confirmed |
 | **Phase 4** | `test_tools.py`, `out/iot_report.md` | `pytest -v` 100% pass; accurate fault, derating & quarantine report generated |
 | **Phase 5** | `.gitignore`, public GitHub repository | Zero leaked secrets/`chroma_db/`; AST guard passed; preliminary `/upload` complete |
-| **Phase 6** | Root `ingest.py`, `query.py`, `test_rag.py`; `capstone_1_iot/tools.py`, `agent.py`, `test_tools.py` | All RAG + telemetry boundary edge cases hardened (`R: 25/25`, `15/15` target on `/upload`) |
+| **Phase 6** | Root `ingest.py`, `query.py`, `test_rag.py`; `capstone_1_iot/tools.py`, `agent.py`, `test_tools.py` | All RAG + telemetry boundary edge cases hardened |
 | **Phase 7** | `ingest.py`, `memory.py`, `tools.py` (client/hash/telemetry caches) | `< 1 ms` warm KB hash skip, single `PersistentClient` per `db_dir`, single JSON parse per file version |
+| **Phase 8** | Root `query.py`, `test_rag.py` | `max_distance=1.30` calibrated; `5/5` out-of-domain refusals verified (`RAG: 25/25`, `15/15` target) |

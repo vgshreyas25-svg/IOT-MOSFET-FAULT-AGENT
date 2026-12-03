@@ -59,3 +59,22 @@ def test_rag_edge_cases(tmp_path: Path):
 
     assert retrieve_context("", db_dir=db) == []
     assert retrieve_context("brownout", db_dir=db, top_k=0) == []
+
+
+def test_out_of_domain_refusals(tmp_path: Path):
+    kb = Path(__file__).resolve().parent / "knowledge_base"
+    db = tmp_path / "chroma_ood"
+    ingest_directory(kb_dir=kb, db_dir=db)
+
+    ood_questions = [
+        "What is the recipe for chocolate cake?",
+        "Who won the FIFA World Cup 2022?",
+        "What is the stock price of Apple today?",
+        "What is the tallest mountain in the world?",
+        "What is the boiling point of mercury?",
+    ]
+    for q in ood_questions:
+        hits = retrieve_context(q, db_dir=db, top_k=3)
+        assert hits == [], f"Expected out-of-domain refusal for {q!r}, got {hits}"
+        ans = synthesize_answer(q, hits, mock_llm=True)
+        assert "Insufficient evidence" in ans
