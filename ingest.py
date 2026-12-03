@@ -10,12 +10,17 @@ DEFAULT_KB_DIR = Path(__file__).resolve().parent / "knowledge_base"
 DEFAULT_DB_DIR = Path(__file__).resolve().parent / "chroma_db"
 
 
-def chunk_text(text: str, chunk_size: int = 500, overlap: int = 50) -> list[str]:
-    """Split text into overlapping character chunks."""
+def _validate_chunk_params(chunk_size: int, overlap: int) -> None:
+    """Validate chunk_size and overlap bounds before chunking or indexing."""
     if isinstance(chunk_size, bool) or not isinstance(chunk_size, int) or chunk_size <= 0:
         raise ValueError("chunk_size must be a positive integer.")
     if isinstance(overlap, bool) or not isinstance(overlap, int) or overlap < 0 or overlap >= chunk_size:
         raise ValueError("overlap must be an integer >= 0 and < chunk_size.")
+
+
+def chunk_text(text: str, chunk_size: int = 500, overlap: int = 50) -> list[str]:
+    """Split text into overlapping character chunks."""
+    _validate_chunk_params(chunk_size, overlap)
     clean = " ".join(text.split())
     if not clean:
         return []
@@ -41,20 +46,18 @@ def ingest_directory(
     overlap: int = 50,
 ) -> int:
     """Save .md and .txt files into ChromaDB with idempotent upsert."""
-    db_dir.mkdir(parents=True, exist_ok=True)
-    client = chromadb.PersistentClient(path=str(db_dir))
+    _validate_chunk_params(chunk_size, overlap)
+    kb_path = Path(kb_dir)
+    db_path = Path(db_dir)
+    db_path.mkdir(parents=True, exist_ok=True)
+    client = chromadb.PersistentClient(path=str(db_path))
     collection = client.get_or_create_collection(collection_name)
 
-    if not kb_dir.is_dir():
+    if not kb_path.is_dir():
         return collection.count()
 
-    # Rebuild collection cleanly so deleted or shortened files leave no orphaned chunks.
-    if collection.count() > 0:
-        client.delete_collection(collection_name)
-        collection = client.get_or_create_collection(collection_name)
-
     docs, ids, metas = [], [], []
-    for path in sorted(kb_dir.glob("*")):
+    for path in sorted(kb_path.glob("*")):
         if path.suffix.lower() not in {".md", ".txt"} or not path.is_file():
             continue
         text = path.read_text(encoding="utf-8", errors="replace")
@@ -62,6 +65,11 @@ def ingest_directory(
             docs.append(chunk)
             ids.append(f"{path.name}::chunk_{idx}")
             metas.append({"source": path.name, "chunk_index": idx})
+
+    # Rebuild collection cleanly so deleted or shortened files leave no orphaned chunks.
+    if collection.count() > 0:
+        client.delete_collection(collection_name)
+        collection = client.get_or_create_collection(collection_name)
 
     if docs:
         collection.upsert(documents=docs, ids=ids, metadatas=metas)
