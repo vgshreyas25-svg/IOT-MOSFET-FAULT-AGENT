@@ -1,0 +1,114 @@
+[
+  {
+    "node_id": "NODE-01",
+    "bus_v": 24.1,
+    "vds_peak_v": 48.0,
+    "temp_c": 46.2,
+    "status": "ok"
+  },
+  {
+    "node_id": "NODE-02",
+    "bus_v": 24.4,
+    "vds_peak_v": 108.5,
+    "temp_c": 94.8,
+    "status": "critical_overvoltage"
+  },
+  {
+    "node_id": "NODE-03",
+    "bus_v": 23.9,
+    "vds_peak_v": 52.3,
+    "temp_c": 49.0,
+    "status": "ok"
+  },
+  {
+    "node_id": "NODE-04",
+    "bus_v": 11.2,
+    "vds_peak_v": 31.0,
+    "temp_c": 79.5,
+    "status": "brownout_warning"
+  },
+  {
+    "node_id": "NODE-05",
+    "bus_v": 24.0,
+    "vds_peak_v": 64.2,
+    "temp_c": 48.5,
+    "status": "ok"
+  },
+  {
+    "node_id": "NODE-06",
+    "bus_v": 23.8,
+    "vds_peak_v": 97.4,
+    "temp_c": 61.0,
+    "status": "guardband_warning"
+  },
+  {
+    "node_id": "NODE-07",
+    "bus_v": 18.4,
+    "vds_peak_v": 72.0,
+    "temp_c": 82.5,
+    "status": "guardband_warning"
+  },
+  {
+    "node_id": "NODE-08",
+    "bus_v": 24.0,
+    "vds_peak_v": 108.6,
+    "temp_c": 74.2,
+    "status": "overvoltage_fault"
+  },
+  {
+    "node_id": "NODE-09",
+    "bus_v": 23.5,
+    "vds_peak_v": 79.5,
+    "temp_c": 91.8,
+    "status": "thermal_fault"
+  },
+  {
+    "node_id": "NODE-10",
+    "bus_v": 16.7,
+    "vds_peak_v": 68.0,
+    "temp_c": 55.4,
+    "status": "brownout_fault"
+  },
+  {
+    "node_id": "NODE-11",
+    "bus_v": 14.9,
+    "vds_peak_v": 124.5,
+    "temp_c": 103.2,
+    "status": "critical_multi_fault"
+  },
+  {
+    "node_id": "NODE-12",
+    "bus_v": 22.7,
+    "vds_peak_v": 104.0,
+    "temp_c": 88.9,
+    "status": "critical_multi_fault"
+  },
+  {
+    "node_id": "NODE-13",
+    "bus_v": 24.0,
+    "vds_peak_v": "NaN",
+    "temp_c": 67.0,
+    "status": "quarantine_nan"
+  },
+  {
+    "node_id": null,
+    "bus_v": 23.9,
+    "vds_peak_v": 85.0,
+    "temp_c": 70.0,
+    "status": "quarantine_missing_id"
+  },
+  {
+    "node_id": "NODE-15",
+    "bus_v": 24.2,
+    "vds_peak_v": 75.0,
+    "temp_c": "SENSOR_ERR",
+    "status": "quarantine_sensor_err"
+  },
+  {
+    "node_id": "NODE-16",
+    "bus_v": -5.0,
+    "vds_peak_v": 62.0,
+    "temp_c": -95.0,
+    "status": "quarantine_unphysical"
+  }
+]
