@@ -117,6 +117,28 @@ The agent model is organized into five decoupled architectural layers built dire
   * Inspect `git status` and commit history to ensure neither `.env` nor `chroma_db/`/`capstone_memory/` was ever staged or committed, while confirming both root Day 2 RAG files and `capstone_1_iot/` files are tracked.
   * Point `origin` (or add a dedicated personal remote) to your own public GitHub repository instead of upstream `Kart-0010-0101/Agentic-AI-VAP`, push the submission branch, submit via `/upload`, and verify preliminary auto-evaluator feedback with the target gate of `15/15` edge cases passing.
 
+### Phase 6: Edge-Case Hardening (Root RAG + Capstone Tools & Step Budget)
+* **Objective:** Resolve the 4 failing edge cases (`11/15 → 15/15` and `R: 21/25 → 25/25`) across root RAG (`ingest.py`, `query.py`) and `capstone_1_iot/`.
+* **Key Actions:**
+  * **Root `ingest.py` Guards:** Validate `chunk_size > 0` and `0 <= overlap < chunk_size` (raising `ValueError` or clamping safely instead of looping/skipping), read files with `errors="replace"` to survive malformed encodings, and prune orphaned chunk IDs when `.md`/`.txt` files are edited or deleted.
+  * **Root `query.py` Guards & Retry Parity:** Return `[]` immediately when `top_k <= 0` or `question.strip() == ""` (preventing Chroma `ValueError`), tighten/validate `max_distance` filtering, and add the same bounded `400`/`429` retry loop + `reasoning_effort="none"` handling used in `agent.py`.
+  * **`capstone_1_iot/tools.py` Edge Cases:**
+    * Guard empty/whitespace `query_text` and invalid `top_k` in `query_specs`, and add optional `max_distance` filtering.
+    * Reject empty `filepath` or directory targets cleanly in `_resolve_safe_path` / file tools instead of triggering `IsADirectoryError`.
+    * Refine physical bounds to `bus_v < 0.0` (so a dead-rail `0.0 V` brownout test is flagged as a fault rather than quarantined, while negative `NODE-16` `-5.0 V` remains quarantined).
+  * **`capstone_1_iot/agent.py` Step-Budget Safety:** Ensure `_mock_decide` respects tight `max_steps` caps (e.g., completing `write_report` before `max_steps` expires even when `max_steps <= 6`).
+* **Exit Criteria:** Root `test_rag.py` and expanded `capstone_1_iot/test_tools.py` pass all boundary/edge-case tests (`15/15` target on `/upload`).
+
+### Phase 7: Ingestion & Runtime Speed Optimization
+* **Objective:** Eliminate redundant binary/embedding initialization and repeated JSON parsing overhead without breaking deterministic validation.
+* **Architecture Note (What Is Stored in Binary Today):** Markdown specs (`data/*.md`) and AAR lessons are already stored in **ChromaDB's local SQLite + HNSW binary index files** (`capstone_memory/`, `chroma_db/`) using ONNX embeddings, whereas `fleet_telemetry.json` is parsed from JSON text on disk (not vector-embedded, since numeric threshold math requires exact values rather than semantic embeddings).
+* **Key Optimization Actions:**
+  * **Pre-Client KB Hash Short-Circuit:** Check `.kb_hash` and `chroma.sqlite3` existence *before* instantiating `chromadb.PersistentClient` in both `ingest.py` files so unchanged KB runs skip in `< 1 ms`.
+  * **In-Process Chroma Client Singleton (`_CLIENT_CACHE`):** Cache `PersistentClient` instances keyed by resolved `db_dir` across `ingest.py`, `memory.py`, and `query_specs` to eliminate repeated SQLite/HNSW/ONNX model loads during a run.
+  * **Sanitized Telemetry Cache (Mtime/Size + Optional Binary Sidecar):** Cache `(valid, quarantined, buckets)` in memory (and optionally as a compressed binary cache file for 1,000+ node datasets) keyed by `(filepath, mtime_ns, size)` so `read_telemetry`, `classify_fleet_severity`, and `audit_quarantine_reasons` parse and sanitize JSON only once per file revision.
+  * **Lean Agent Round-Trips:** Keep compacted trace payloads minimal and avoid redundant sequential tool calls when cached/recalled context is sufficient.
+* **Exit Criteria:** Warm `Run 2` ingestion + recall + audit completes significantly faster (`Run 2 << Run 1`), with zero redundant ChromaDB client cold-starts per run.
+
 ---
 
 ## 5. Phase-to-Deliverable Traceability Matrix
@@ -128,4 +150,6 @@ The agent model is organized into five decoupled architectural layers built dire
 | **Phase 2** | `tools.py` (`TOOL_REGISTRY` expanded from 4 to 7 tools + shared helpers) | Deterministic JSON outputs for derating, severity tiers, and quarantine audit (`NODE-13`–`NODE-16` caught) |
 | **Phase 3** | `tools.py`, `agent.py`, `memory.py` | All 5 failure modes + `read_telemetry` path-jail & `413`/JSON safety handled; `Run 2 < Run 1` confirmed |
 | **Phase 4** | `test_tools.py`, `out/iot_report.md` | `pytest -v` 100% pass; accurate fault, derating & quarantine report generated |
-| **Phase 5** | `.gitignore`, public GitHub repository | Zero leaked secrets/`chroma_db/`; AST guard passed; target `15/15` edge cases on `/upload` |
+| **Phase 5** | `.gitignore`, public GitHub repository | Zero leaked secrets/`chroma_db/`; AST guard passed; preliminary `/upload` complete |
+| **Phase 6** | Root `ingest.py`, `query.py`, `test_rag.py`; `capstone_1_iot/tools.py`, `agent.py`, `test_tools.py` | All RAG + telemetry boundary edge cases hardened (`R: 25/25`, `15/15` target on `/upload`) |
+| **Phase 7** | `ingest.py`, `memory.py`, `tools.py` (client/hash/telemetry caches) | `< 1 ms` warm KB hash skip, single `PersistentClient` per `db_dir`, single JSON parse per file version |

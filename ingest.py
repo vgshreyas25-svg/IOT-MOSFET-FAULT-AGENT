@@ -12,6 +12,10 @@ DEFAULT_DB_DIR = Path(__file__).resolve().parent / "chroma_db"
 
 def chunk_text(text: str, chunk_size: int = 500, overlap: int = 50) -> list[str]:
     """Split text into overlapping character chunks."""
+    if chunk_size <= 0:
+        raise ValueError("chunk_size must be positive.")
+    if overlap < 0 or overlap >= chunk_size:
+        raise ValueError("overlap must be >= 0 and < chunk_size.")
     clean = " ".join(text.split())
     if not clean:
         return []
@@ -41,11 +45,19 @@ def ingest_directory(
     client = chromadb.PersistentClient(path=str(db_dir))
     collection = client.get_or_create_collection(collection_name)
 
+    if not kb_dir.is_dir():
+        return collection.count()
+
+    # Rebuild collection cleanly so deleted or shortened files leave no orphaned chunks.
+    if collection.count() > 0:
+        client.delete_collection(collection_name)
+        collection = client.get_or_create_collection(collection_name)
+
     docs, ids, metas = [], [], []
     for path in sorted(kb_dir.glob("*")):
         if path.suffix.lower() not in {".md", ".txt"} or not path.is_file():
             continue
-        text = path.read_text(encoding="utf-8")
+        text = path.read_text(encoding="utf-8", errors="replace")
         for idx, chunk in enumerate(chunk_text(text, chunk_size=chunk_size, overlap=overlap)):
             docs.append(chunk)
             ids.append(f"{path.name}::chunk_{idx}")

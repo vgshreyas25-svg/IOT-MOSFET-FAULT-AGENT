@@ -36,3 +36,26 @@ def test_retrieval_hits_irf540n_and_cites_source(tmp_path: Path):
 
     ans = synthesize_answer("What is max Vds of IRF540N?", hits, mock_llm=True)
     assert "[irf540n_mosfet.md]" in ans
+
+
+def test_rag_edge_cases(tmp_path: Path):
+    import pytest
+
+    with pytest.raises(ValueError):
+        chunk_text("hello world", chunk_size=0, overlap=0)
+    with pytest.raises(ValueError):
+        chunk_text("hello world", chunk_size=10, overlap=10)
+
+    kb = tmp_path / "kb"
+    db = tmp_path / "db"
+    kb.mkdir()
+    (kb / "a.md").write_text("MOSFET max Vds is 100 V for IRF540N.", encoding="utf-8")
+    assert ingest_directory(kb_dir=kb, db_dir=db) == 1
+
+    # Removing a.md and adding b.md should not leave stale a.md chunks
+    (kb / "a.md").unlink()
+    (kb / "b.md").write_text("Bus brownout limit is 18 V.", encoding="utf-8")
+    assert ingest_directory(kb_dir=kb, db_dir=db) == 1
+
+    assert retrieve_context("", db_dir=db) == []
+    assert retrieve_context("brownout", db_dir=db, top_k=0) == []

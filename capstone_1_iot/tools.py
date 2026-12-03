@@ -5,7 +5,13 @@ from __future__ import annotations
 import json
 import math
 from pathlib import Path
-import chromadb
+
+try:
+    from .ingest import get_chroma_client
+except ImportError:
+    from ingest import get_chroma_client
+
+_TELEMETRY_CACHE: dict[tuple[str, int, int], tuple[list, list[dict], list[dict], dict[str, list]]] = {}
 
 QUARANTINE_BUCKETS = (
     "invalid_record_type",
@@ -97,7 +103,7 @@ def _sanitize_telemetry_rows(
         bus_v = float(row["bus_v"])
         vds_peak_v = float(row["vds_peak_v"])
         temp_c = float(row["temp_c"])
-        if bus_v <= 0.0 or vds_peak_v < 0.0 or temp_c < -50.0:
+        if bus_v < 0.0 or vds_peak_v < 0.0 or temp_c < -50.0:
             entry = {"index": idx, "node_id": node_id, "reason": "unphysical_reading"}
             quarantined.append(entry)
             buckets["unphysical_reading"].append(entry)
@@ -108,17 +114,19 @@ def _sanitize_telemetry_rows(
     return valid, quarantined, buckets
 
 
-def _load_telemetry_file(workdir: Path, filepath: str) -> tuple[list | None, dict | None]:
-    """Load and validate JSON list from filepath inside workdir."""
+def _get_sanitized_telemetry(
+    workdir: Path, filepath: str
+) -> tuple[list | None, list[dict] | None, list[dict] | None, dict[str, list] | None, dict | None]:
+    """Load, sanitize, and cache telemetry keyed by (resolved_path, mtime_ns, size)."""
     target, err = _resolve_safe_path(workdir, filepath)
     if err is not None:
-        return None, err
+        return None, None, None, None, err
     assert target is not None
 
     if not target.is_file():
         data_dir = workdir / "data"
         hints = sorted(f"data/{p.name}" for p in data_dir.iterdir()) if data_dir.is_dir() else []
-        return None, {
+        return None, None, None, None, {
             "ok": False,
             "error": "FileNotFoundError",
             "error_type": "FileNotFoundError",
@@ -126,10 +134,17 @@ def _load_telemetry_file(workdir: Path, filepath: str) -> tuple[list | None, dic
             "hints": hints,
         }
 
+    st = target.stat()
+    cache_key = (str(target), st.st_mtime_ns, st.st_size)
+    cached = _TELEMETRY_CACHE.get(cache_key)
+    if cached is not None:
+        raw, valid, quarantined, buckets = cached
+        return raw, valid, quarantined, buckets, None
+
     try:
         raw = json.loads(target.read_text(encoding="utf-8"))
     except json.JSONDecodeError as exc:
-        return None, {
+        return None, None, None, None, {
             "ok": False,
             "error": "JSONDecodeError",
             "error_type": "JSONDecodeError",
@@ -137,14 +152,16 @@ def _load_telemetry_file(workdir: Path, filepath: str) -> tuple[list | None, dic
         }
 
     if not isinstance(raw, list):
-        return None, {
+        return None, None, None, None, {
             "ok": False,
             "error": "SchemaError",
             "error_type": "SchemaError",
             "detail": "Expected JSON list of telemetry records.",
         }
 
-    return raw, None
+    valid, quarantined, buckets = _sanitize_telemetry_rows(raw)
+    _TELEMETRY_CACHE[cache_key] = (raw, valid, quarantined, buckets)
+    return raw, valid, quarantined, buckets, None
 
 
 def list_dir(workdir: Path, directory: str = ".") -> dict:
@@ -168,25 +185,30 @@ def list_dir(workdir: Path, directory: str = ".") -> dict:
 
 def read_telemetry(workdir: Path, filepath: str) -> dict:
     """Read, sanitize, and quarantine IoT telemetry JSON records."""
-    raw, err = _load_telemetry_file(workdir, filepath)
+    _, valid, quarantined, _, err = _get_sanitized_telemetry(workdir, filepath)
     if err is not None:
         return err
-    assert raw is not None
-
-    valid, quarantined, _ = _sanitize_telemetry_rows(raw)
+    assert valid is not None and quarantined is not None
     return {"ok": True, "filepath": filepath, "records": valid, "quarantined": quarantined}
 
 
-def query_specs(workdir: Path, query_text: str) -> dict:
+def query_specs(
+    workdir: Path,
+    query_text: str,
+    top_k: int = 2,
+    max_distance: float = 1.65,
+) -> dict:
     """Query indexed MOSFET and thermal derating specifications from ChromaDB."""
+    if not isinstance(query_text, str) or not query_text.strip() or top_k <= 0:
+        return {"ok": True, "hits": []}
     try:
-        client = chromadb.PersistentClient(path=str(workdir / "capstone_memory"))
+        client = get_chroma_client(workdir / "capstone_memory")
         col = client.get_or_create_collection("iot_specs")
         if col.count() == 0:
             return {"ok": True, "hits": []}
         res = col.query(
             query_texts=[query_text],
-            n_results=min(2, col.count()),
+            n_results=min(top_k, col.count()),
             include=["documents", "distances"],
         )
         return {
@@ -194,6 +216,7 @@ def query_specs(workdir: Path, query_text: str) -> dict:
             "hits": [
                 {"text": d, "distance": round(float(dist), 4)}
                 for d, dist in zip(res["documents"][0], res["distances"][0])
+                if float(dist) <= max_distance
             ],
         }
     except Exception as exc:
@@ -267,12 +290,10 @@ def classify_fleet_severity(
     filepath: str = "data/fleet_telemetry.json",
 ) -> dict:
     """Classify valid telemetry nodes into CRITICAL, FAULT, WARNING, and HEALTHY tiers."""
-    raw, err = _load_telemetry_file(workdir, filepath)
+    _, valid, quarantined, _, err = _get_sanitized_telemetry(workdir, filepath)
     if err is not None:
         return err
-    assert raw is not None
-
-    valid, quarantined, _ = _sanitize_telemetry_rows(raw)
+    assert valid is not None and quarantined is not None
     tiers: dict[str, list[str]] = {
         "CRITICAL": [],
         "FAULT": [],
@@ -314,12 +335,10 @@ def audit_quarantine_reasons(
     filepath: str = "data/fleet_telemetry.json",
 ) -> dict:
     """Audit raw telemetry records and categorize quarantined rows by defect bucket."""
-    raw, err = _load_telemetry_file(workdir, filepath)
+    raw, valid, quarantined, buckets, err = _get_sanitized_telemetry(workdir, filepath)
     if err is not None:
         return err
-    assert raw is not None
-
-    valid, quarantined, buckets = _sanitize_telemetry_rows(raw)
+    assert raw is not None and valid is not None and quarantined is not None and buckets is not None
     return {
         "ok": True,
         "filepath": filepath,

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import os
+import time
 from pathlib import Path
 import chromadb
 import requests
@@ -21,7 +22,7 @@ def retrieve_context(
     collection_name: str = "ece_knowledge",
 ) -> list[dict]:
     """Query ChromaDB and keep chunks within the max distance cap."""
-    if not question.strip():
+    if not question.strip() or top_k <= 0:
         return []
     client = chromadb.PersistentClient(path=str(db_dir))
     collection = client.get_or_create_collection(collection_name)
@@ -55,27 +56,38 @@ def synthesize_answer(question: str, chunks: list[dict], mock_llm: bool = False)
         return f"Grounded Answer (from [{top['source']}], dist={top['distance']}):\n{top['text']}"
 
     model = os.environ.get("GROQ_MODEL", DEFAULT_GROQ_MODEL).strip() or DEFAULT_GROQ_MODEL
-    resp = requests.post(
-        "https://api.groq.com/openai/v1/chat/completions",
-        headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
-        json={
-            "model": model,
-            "messages": [
-                {
-                    "role": "system",
-                    "content": (
-                        "Answer strictly using the provided technical context. "
-                        "Cite the source filename in brackets, e.g. [irf540n_mosfet.md]. "
-                        "If context is missing, say 'Insufficient evidence'."
-                    ),
-                },
-                {"role": "user", "content": f"Context:\n{context_block}\n\nQuestion: {question}"},
-            ],
-            "temperature": 0.1,
-            "max_tokens": 350,
-        },
-        timeout=25,
-    )
+    payload: dict = {
+        "model": model,
+        "messages": [
+            {
+                "role": "system",
+                "content": (
+                    "Answer strictly using the provided technical context. "
+                    "Cite the source filename in brackets, e.g. [irf540n_mosfet.md]. "
+                    "If context is missing, say 'Insufficient evidence'."
+                ),
+            },
+            {"role": "user", "content": f"Context:\n{context_block}\n\nQuestion: {question}"},
+        ],
+        "temperature": 0.1,
+        "max_tokens": 350,
+    }
+    if "qwen" in model.lower():
+        payload["reasoning_effort"] = "none"
+
+    resp = None
+    for attempt in range(4):
+        resp = requests.post(
+            "https://api.groq.com/openai/v1/chat/completions",
+            headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
+            json=payload,
+            timeout=25,
+        )
+        if resp.status_code not in (400, 429) or attempt == 3:
+            break
+        wait_s = min(float(resp.headers.get("Retry-After", 4 * (attempt + 1))), 25.0) if resp.status_code == 429 else 1.0
+        time.sleep(wait_s)
+    assert resp is not None
     resp.raise_for_status()
     data = resp.json()
     return data["choices"][0]["message"]["content"]

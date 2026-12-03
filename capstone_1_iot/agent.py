@@ -119,7 +119,13 @@ def _llm_decide(goal: str, trace: list[dict], precedents: list[dict]) -> dict:
     raise RuntimeError(f"Failed to parse valid JSON from LLM after retries: {last_exc}")
 
 
-def _mock_decide(step: int, trace: list[dict], precedents: list[dict], telemetry_rel: str) -> dict:
+def _mock_decide(
+    step: int,
+    trace: list[dict],
+    precedents: list[dict],
+    telemetry_rel: str,
+    max_steps: int = 12,
+) -> dict:
     warm = any("fleet_telemetry" in p["lesson"] or "data/" in p["lesson"] for p in precedents)
     last_obs = trace[-1]["observation"] if trace else {}
 
@@ -158,25 +164,25 @@ def _mock_decide(step: int, trace: list[dict], precedents: list[dict], telemetry
     )
     records = telemetry_step.get("records", [])
 
-    if "query_specs" not in called:
+    if "query_specs" not in called and step < max_steps:
         return {
             "thought": "Check IRF540N Vds & thermal limits from Chroma specs.",
             "tool": "query_specs",
             "args": {"query_text": "MOSFET max Vds and enclosure temperature derating"},
         }
-    if "audit_quarantine_reasons" not in called:
+    if step < max_steps - 1 and "audit_quarantine_reasons" not in called:
         return {
             "thought": "Audit quarantined rows by defect bucket.",
             "tool": "audit_quarantine_reasons",
             "args": {"filepath": telemetry_rel},
         }
-    if "classify_fleet_severity" not in called:
+    if step < max_steps - 1 and "classify_fleet_severity" not in called:
         return {
             "thought": "Classify valid fleet nodes by severity tier.",
             "tool": "classify_fleet_severity",
             "args": {"filepath": telemetry_rel},
         }
-    if "calculate_thermal_derating" not in called and records:
+    if step < max_steps and "calculate_thermal_derating" not in called and records:
         hottest = max(float(r.get("temp_c", 25.0)) for r in records)
         return {
             "thought": "Compute MOSFET thermal derating for hottest node.",
@@ -229,7 +235,11 @@ def run_agent(
     trace: list[dict] = []
     for step in range(1, max_steps + 1):
         t0 = time.perf_counter()
-        decision = _mock_decide(step, trace, precedents, telemetry_rel) if mock_llm else _llm_decide(goal, trace, precedents)
+        decision = (
+            _mock_decide(step, trace, precedents, telemetry_rel, max_steps=max_steps)
+            if mock_llm
+            else _llm_decide(goal, trace, precedents)
+        )
         tool = decision.get("tool")
         args = decision.get("args", {})
         if tool == "FINAL_ANSWER":
